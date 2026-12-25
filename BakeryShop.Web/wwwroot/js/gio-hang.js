@@ -9,6 +9,18 @@ export function dinhDangTien(soTien) {
     return so.toLocaleString("vi-VN") + "₫";
 }
 
+function suaDuongDanAnhCu(danhSachMuc) {
+    let coThayDoi = false;
+    for (let i = 0; i < danhSachMuc.length; i++) {
+        const muc = danhSachMuc[i];
+        if (muc != null && typeof muc.anhUrl === "string" && muc.anhUrl.endsWith(".svg")) {
+            muc.anhUrl = muc.anhUrl.slice(0, -4) + ".jpg";
+            coThayDoi = true;
+        }
+    }
+    return coThayDoi;
+}
+
 export function docGioHang() {
     const chuoi = localStorage.getItem(KHOA_GIO_HANG);
     if (chuoi == null || chuoi === "") {
@@ -19,6 +31,9 @@ export function docGioHang() {
         const duLieu = JSON.parse(chuoi);
         if (Array.isArray(duLieu) === false) {
             return [];
+        }
+        if (suaDuongDanAnhCu(duLieu) === true) {
+            localStorage.setItem(KHOA_GIO_HANG, JSON.stringify(duLieu));
         }
         return duLieu;
     } catch (loi) {
@@ -40,6 +55,9 @@ export function docNhapHopQua() {
         const duLieu = JSON.parse(chuoi);
         if (duLieu == null || Array.isArray(duLieu.danhSachMuc) === false) {
             return { maVoHop: 1, danhSachMuc: [] };
+        }
+        if (suaDuongDanAnhCu(duLieu.danhSachMuc) === true) {
+            localStorage.setItem(KHOA_HOP_QUA, JSON.stringify(duLieu));
         }
         return duLieu;
     } catch (loi) {
