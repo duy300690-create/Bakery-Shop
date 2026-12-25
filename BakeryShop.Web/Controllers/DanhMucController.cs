@@ -1,4 +1,5 @@
 using BakeryShop.Web.DichVu;
+using BakeryShop.Web.Models.Enum;
 using BakeryShop.Web.Models.ThucThe;
 using BakeryShop.Web.Models.ViewModel;
 using Microsoft.AspNetCore.Mvc;
@@ -25,7 +26,10 @@ public class DanhMucController : Controller
         List<LoaiSanPham> danhSachLoai = _dichVuSanPham.LayTatCaLoai();
         List<PhanKhuc> danhSachPhanKhuc = _dichVuSanPham.LayTatCaPhanKhuc();
 
-        string tieuDeTrang = "Tất cả bánh kẹo nhập khẩu Tết 2027";
+        NhomLocSanPham boLocNhom = BoChuyenDoiEnum.ChuyenSangNhomLoc(nhom);
+        KieuSapXepSanPham kieuSapXep = BoChuyenDoiEnum.ChuyenSangKieuSapXep(sapXep);
+
+        string tieuDeTrang = BoChuyenDoiEnum.LayTieuDeNhom(boLocNhom);
         if (string.IsNullOrWhiteSpace(loai) == false)
         {
             for (int i = 0; i < danhSachLoai.Count; i++)
@@ -48,38 +52,18 @@ public class DanhMucController : Controller
                 }
             }
         }
-        else if (nhom == "noi-bat")
-        {
-            tieuDeTrang = "Tuyển tập nổi bật Tết 2027";
-        }
-        else if (nhom == "hang-moi")
-        {
-            tieuDeTrang = "Hàng mới về mùa Xuân 2027";
-        }
-        else if (nhom == "loai-moi")
-        {
-            tieuDeTrang = "Dòng sản phẩm mới ra mắt";
-        }
-        else if (nhom == "ban-chay")
-        {
-            tieuDeTrang = "Sản phẩm bán chạy nhất";
-        }
-        else if (nhom == "khuyen-mai")
-        {
-            tieuDeTrang = "Ưu đãi đặc biệt mùa Tết";
-        }
 
         DanhMucViewModel duLieu = new DanhMucViewModel
         {
             TieuDeTrang = tieuDeTrang,
             DuongDanLoaiDangChon = loai == null ? string.Empty : loai,
             DuongDanPhanKhucDangChon = phanKhuc == null ? string.Empty : phanKhuc,
-            BoLocNhom = nhom == null ? string.Empty : nhom,
+            BoLocNhom = boLocNhom,
             TuKhoa = tuKhoa == null ? string.Empty : tuKhoa,
-            SapXep = string.IsNullOrWhiteSpace(sapXep) == true ? "mac-dinh" : sapXep,
+            SapXep = kieuSapXep,
             DanhSachLoai = danhSachLoai,
             DanhSachPhanKhuc = danhSachPhanKhuc,
-            DanhSachSanPham = _dichVuSanPham.LocSanPham(loai, phanKhuc, nhom, tuKhoa, sapXep)
+            DanhSachSanPham = _dichVuSanPham.LocSanPham(loai, phanKhuc, boLocNhom, tuKhoa, kieuSapXep)
         };
 
         return View(duLieu);

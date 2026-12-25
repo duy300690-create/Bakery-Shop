@@ -1,5 +1,6 @@
 using BakeryShop.Web.DuLieu;
 using BakeryShop.Web.Models.Dto;
+using BakeryShop.Web.Models.Enum;
 using BakeryShop.Web.Models.ThucThe;
 using Microsoft.EntityFrameworkCore;
 
@@ -327,9 +328,9 @@ public class DichVuSanPham
     public List<SanPhamDto> LocSanPham(
         string? duongDanLoai,
         string? duongDanPhanKhuc,
-        string? boLocNhom,
+        NhomLocSanPham boLocNhom,
         string? tuKhoa,
-        string? sapXep)
+        KieuSapXepSanPham sapXep)
     {
         List<SanPham> tatCa = LayDanhSachThucTheDayDu();
         List<SanPhamDto> ketQua = new List<SanPhamDto>();
@@ -374,28 +375,28 @@ public class DichVuSanPham
                 }
             }
 
-            if (string.IsNullOrWhiteSpace(boLocNhom) == false)
+            if (boLocNhom != NhomLocSanPham.TatCa)
             {
-                if (boLocNhom == "noi-bat" && sp.LaNoiBat == false)
+                if (boLocNhom == NhomLocSanPham.NoiBat && sp.LaNoiBat == false)
                 {
                     continue;
                 }
-                else if (boLocNhom == "hang-moi" && sp.LaHangMoi == false)
+                else if (boLocNhom == NhomLocSanPham.HangMoi && sp.LaHangMoi == false)
                 {
                     continue;
                 }
-                else if (boLocNhom == "ban-chay" && sp.LaBanChay == false)
+                else if (boLocNhom == NhomLocSanPham.BanChay && sp.LaBanChay == false)
                 {
                     continue;
                 }
-                else if (boLocNhom == "loai-moi")
+                else if (boLocNhom == NhomLocSanPham.LoaiMoi)
                 {
                     if (sp.LoaiSanPham == null || sp.LoaiSanPham.LaLoaiMoi == false)
                     {
                         continue;
                     }
                 }
-                else if (boLocNhom == "khuyen-mai" && sp.DangKhuyenMai == false)
+                else if (boLocNhom == NhomLocSanPham.KhuyenMai && sp.DangKhuyenMai == false)
                 {
                     continue;
                 }
@@ -414,11 +415,11 @@ public class DichVuSanPham
             ketQua.Add(ChuyenSangDto(sp));
         }
 
-        if (sapXep == "gia-tang")
+        if (sapXep == KieuSapXepSanPham.GiaTang)
         {
             ketQua.Sort(SoSanhGiaTang);
         }
-        else if (sapXep == "gia-giam")
+        else if (sapXep == KieuSapXepSanPham.GiaGiam)
         {
             ketQua.Sort(SoSanhGiaGiam);
         }

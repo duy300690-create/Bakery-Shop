@@ -58,34 +58,34 @@
             <div class="col-md-2">
                 <label class="form-label small fw-semibold">Sắp xếp</label>
                 <select name="sapXep" class="form-select form-select-sm">
-                    @if (Model.SapXep == "mac-dinh")
+                    @if (Model.SapXep == KieuSapXepSanPham.MacDinh)
                     {
-                        <option value="mac-dinh" selected="selected">Mặc định</option>
+                        <option value="@BoChuyenDoiEnum.MaSapXepMacDinh" selected="selected">Mặc định</option>
                     }
                     else
                     {
-                        <option value="mac-dinh">Mặc định</option>
+                        <option value="@BoChuyenDoiEnum.MaSapXepMacDinh">Mặc định</option>
                     }
-                    @if (Model.SapXep == "gia-tang")
+                    @if (Model.SapXep == KieuSapXepSanPham.GiaTang)
                     {
-                        <option value="gia-tang" selected="selected">Giá tăng dần</option>
-                    }
-                    else
-                    {
-                        <option value="gia-tang">Giá tăng dần</option>
-                    }
-                    @if (Model.SapXep == "gia-giam")
-                    {
-                        <option value="gia-giam" selected="selected">Giá giảm dần</option>
+                        <option value="@BoChuyenDoiEnum.MaSapXepGiaTang" selected="selected">Giá tăng dần</option>
                     }
                     else
                     {
-                        <option value="gia-giam">Giá giảm dần</option>
+                        <option value="@BoChuyenDoiEnum.MaSapXepGiaTang">Giá tăng dần</option>
+                    }
+                    @if (Model.SapXep == KieuSapXepSanPham.GiaGiam)
+                    {
+                        <option value="@BoChuyenDoiEnum.MaSapXepGiaGiam" selected="selected">Giá giảm dần</option>
+                    }
+                    else
+                    {
+                        <option value="@BoChuyenDoiEnum.MaSapXepGiaGiam">Giá giảm dần</option>
                     }
                 </select>
             </div>
             <div class="col-md-2 d-flex gap-2">
-                <input type="hidden" name="nhom" value="@Model.BoLocNhom" />
+                <input type="hidden" name="nhom" value="@BoChuyenDoiEnum.LayMaDuongDanNhom(Model.BoLocNhom)" />
                 <button type="submit" class="btn btn-sm btn-tet-chinh flex-grow-1">Lọc</button>
                 <a href="/danh-muc" class="btn btn-sm btn-outline-secondary">Xóa</a>
             </div>
