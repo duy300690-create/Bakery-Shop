@@ -373,6 +373,57 @@ html, body {
     display: block;
 }
 
+.khung-anh-combo-click {
+    cursor: pointer;
+    position: relative;
+}
+
+.nhan-xem-ben-trong {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(35, 31, 32, 0.78);
+    color: var(--anh-kim-sang);
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 0.3rem 0.78rem;
+    border-radius: 999px;
+    white-space: nowrap;
+    border: 1px solid rgba(226, 195, 122, 0.55);
+    transition: background-color 0.2s ease;
+}
+
+.khung-anh-combo-click:hover .nhan-xem-ben-trong {
+    background-color: var(--do-ruou-vang);
+    color: var(--trang);
+}
+
+.anh-nho-hop-qua {
+    cursor: pointer;
+    border: 2px solid var(--vien-nhe);
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: var(--trang);
+    transition: all 0.2s ease;
+    padding: 0;
+    width: 100%;
+    text-align: left;
+}
+
+.anh-nho-hop-qua img {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    display: block;
+}
+
+.anh-nho-hop-qua:hover,
+.anh-nho-hop-qua.dang-chon {
+    border-color: var(--do-ruou-vang);
+    box-shadow: 0 0 0 3px rgba(139, 30, 45, 0.16);
+}
+
 @media (max-width: 767.98px) {
     .banner-tet-slide {
         min-height: 360px;

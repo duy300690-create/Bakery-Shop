@@ -1,4 +1,4 @@
-﻿using BakeryShop.Web.Models.ThucThe;
+using BakeryShop.Web.Models.ThucThe;
 
 namespace BakeryShop.Web.DuLieu;
 
@@ -11,54 +11,54 @@ public static class KhoiTaoDuLieuMau
         danhSach.Add(new LoaiSanPham
         {
             MaLoai = 1,
-            TenLoai = "BÃ¡nh Quy BÆ¡ Nháº­p Kháº©u",
+            TenLoai = "Bánh Quy Bơ Nhập Khẩu",
             DuongDan = "banh-quy-bo",
-            MoTaNgan = "Há»™p thiáº¿c bÃ¡nh quy bÆ¡ Äan Máº¡ch, PhÃ¡p vÃ  Nháº­t Báº£n thÆ¡m bÃ©o cho bÃ n trÃ  Táº¿t.",
+            MoTaNgan = "Hộp thiếc bánh quy bơ Đan Mạch, Pháp và Nhật Bản thơm béo cho bàn trà Tết.",
             LaLoaiMoi = false,
             ThuTuHienThi = 1
         });
         danhSach.Add(new LoaiSanPham
         {
             MaLoai = 2,
-            TenLoai = "Socola Nghá»‡ NhÃ¢n",
+            TenLoai = "Socola Nghệ Nhân",
             DuongDan = "socola-nghe-nhan",
-            MoTaNgan = "Praline Bá»‰, Truffle Thá»¥y SÄ© vÃ  Nama cacao nguyÃªn cháº¥t tinh tuyá»ƒn.",
+            MoTaNgan = "Praline Bỉ, Truffle Thụy Sĩ và Nama cacao nguyên chất tinh tuyển.",
             LaLoaiMoi = false,
             ThuTuHienThi = 2
         });
         danhSach.Add(new LoaiSanPham
         {
             MaLoai = 3,
-            TenLoai = "Káº¹o Má»m & Nougat",
+            TenLoai = "Kẹo Mềm & Nougat",
             DuongDan = "keo-mem-nougat",
-            MoTaNgan = "Káº¹o háº¡nh nhÃ¢n sá»¯a ÄÃ i Loan, káº¹o trÃ¡i cÃ¢y Nháº­t Báº£n vÃ  caramel PhÃ¡p.",
+            MoTaNgan = "Kẹo hạnh nhân sữa Đài Loan, kẹo trái cây Nhật Bản và caramel Pháp.",
             LaLoaiMoi = true,
             ThuTuHienThi = 3
         });
         danhSach.Add(new LoaiSanPham
         {
             MaLoai = 4,
-            TenLoai = "Háº¡t Dinh DÆ°á»¡ng Rang Má»™c",
+            TenLoai = "Hạt Dinh Dưỡng Rang Mộc",
             DuongDan = "hat-dinh-duong",
-            MoTaNgan = "Macca Ãšc, háº¡t dáº» cÆ°á»i Má»¹ vÃ  háº¡nh nhÃ¢n rang bÆ¡ máº­t ong Ã­t Ä‘Æ°á»ng.",
+            MoTaNgan = "Macca Úc, hạt dẻ cười Mỹ và hạnh nhân rang bơ mật ong ít đường.",
             LaLoaiMoi = false,
             ThuTuHienThi = 4
         });
         danhSach.Add(new LoaiSanPham
         {
             MaLoai = 5,
-            TenLoai = "TrÃ  & Matcha ThÆ°á»Ÿng XuÃ¢n",
+            TenLoai = "Trà & Matcha Thưởng Xuân",
             DuongDan = "tra-matcha",
-            MoTaNgan = "TrÃ  Ã´ long ÄÃ i Loan, matcha Uji vÃ  trÃ  hoa há»“ng Anh Quá»‘c káº¿t há»£p cÃ¹ng bÃ¡nh.",
+            MoTaNgan = "Trà ô long Đài Loan, matcha Uji và trà hoa hồng Anh Quốc kết hợp cùng bánh.",
             LaLoaiMoi = true,
             ThuTuHienThi = 5
         });
         danhSach.Add(new LoaiSanPham
         {
             MaLoai = 6,
-            TenLoai = "BÃ¡nh Trung Gian & Wafer",
+            TenLoai = "Bánh Trung Gian & Wafer",
             DuongDan = "banh-wafer",
-            MoTaNgan = "BÃ¡nh xá»‘p phá»§ kem háº¡t phá»‰ Ã vÃ  bÃ¡nh quáº¿ cuá»™n giÃ²n tan cao cáº¥p.",
+            MoTaNgan = "Bánh xốp phủ kem hạt phỉ Ý và bánh quế cuộn giòn tan cao cấp.",
             LaLoaiMoi = false,
             ThuTuHienThi = 6
         });
@@ -73,23 +73,23 @@ public static class KhoiTaoDuLieuMau
         danhSach.Add(new PhanKhuc
         {
             MaPhanKhuc = 1,
-            TenPhanKhuc = "Phá»• thÃ´ng",
+            TenPhanKhuc = "Phổ thông",
             DuongDan = "pho-thong",
-            MoTa = "Thiáº¿t káº¿ tráº» trung, giÃ¡ dá»… tiáº¿p cáº­n, phÃ¹ há»£p biáº¿u báº¡n bÃ¨ vÃ  gia Ä‘Ã¬nh."
+            MoTa = "Thiết kế trẻ trung, giá dễ tiếp cận, phù hợp biếu bạn bè và gia đình."
         });
         danhSach.Add(new PhanKhuc
         {
             MaPhanKhuc = 2,
-            TenPhanKhuc = "Cao cáº¥p",
+            TenPhanKhuc = "Cao cấp",
             DuongDan = "cao-cap",
-            MoTa = "NguyÃªn liá»‡u tuyá»ƒn chá»n tá»« chÃ¢u Ã‚u vÃ  Nháº­t Báº£n, há»™p thiáº¿c Ã©p kim sang trá»ng."
+            MoTa = "Nguyên liệu tuyển chọn từ châu Âu và Nhật Bản, hộp thiếc ép kim sang trọng."
         });
         danhSach.Add(new PhanKhuc
         {
             MaPhanKhuc = 3,
-            TenPhanKhuc = "Doanh nghiá»‡p VIP",
+            TenPhanKhuc = "Doanh nghiệp VIP",
             DuongDan = "doanh-nghiep-vip",
-            MoTa = "DÃ²ng phiÃªn báº£n giá»›i háº¡n Táº¿t 2027, phÃ¹ há»£p tri Ã¢n Ä‘á»‘i tÃ¡c vÃ  khÃ¡ch hÃ ng VIP."
+            MoTa = "Dòng phiên bản giới hạn Tết 2027, phù hợp tri ân đối tác và khách hàng VIP."
         });
 
         return danhSach;
@@ -104,13 +104,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 1,
             MaLoai = 1,
             MaPhanKhuc = 2,
-            TenSanPham = "BÃ¡nh Quy BÆ¡ HoÃ ng Gia Äan Máº¡ch 454g",
+            TenSanPham = "Bánh Quy Bơ Hoàng Gia Đan Mạch 454g",
             DuongDan = "banh-quy-bo-hoang-gia-dan-mach-454g",
-            XuatXu = "Äan Máº¡ch",
-            ThanhPhan = "Bá»™t mÃ¬, bÆ¡ láº¡t Äan Máº¡ch 26%, Ä‘Æ°á»ng mÃ­a, trá»©ng gÃ  tÆ°Æ¡i, vani tá»± nhiÃªn, muá»‘i biá»ƒn.",
-            CanhBaoDiUng = "Chá»©a lÃºa mÃ¬, sá»¯a vÃ  trá»©ng. CÃ³ thá»ƒ chá»©a váº¿t háº¡nh nhÃ¢n.",
+            XuatXu = "Đan Mạch",
+            ThanhPhan = "Bột mì, bơ lạt Đan Mạch 26%, đường mía, trứng gà tươi, vani tự nhiên, muối biển.",
+            CanhBaoDiUng = "Chứa lúa mì, sữa và trứng. Có thể chứa vết hạnh nhân.",
             TrongLuongGram = 454,
-            HanSuDung = "18 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "18 tháng kể từ ngày sản xuất",
             GiaGoc = 420000,
             GiaKhuyenMai = 365000,
             DangKhuyenMai = true,
@@ -118,7 +118,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = false,
             LaBanChay = true,
             AnhDaiDienUrl = "/anh/san-pham/banh-quy-dan-mach.jpg",
-            MoTaChiTiet = "Há»™p thiáº¿c Ä‘á» rÆ°á»£u vang Ã©p kim phiÃªn báº£n Táº¿t 2027. Tá»«ng chiáº¿c bÃ¡nh giÃ²n rá»¥m, dáº­y mÃ¹i bÆ¡ lÃªn men truyá»n thá»‘ng Äan Máº¡ch.",
+            MoTaChiTiet = "Hộp thiếc đỏ rượu vang ép kim phiên bản Tết 2027. Từng chiếc bánh giòn rụm, dậy mùi bơ lên men truyền thống Đan Mạch.",
             SoLuongTon = 85,
             TrangThaiHienThi = true
         });
@@ -127,13 +127,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 2,
             MaLoai = 1,
             MaPhanKhuc = 2,
-            TenSanPham = "BÃ¡nh Quy BÆ¡ Muá»‘i Biá»ƒn Bretagne",
+            TenSanPham = "Bánh Quy Bơ Muối Biển Bretagne",
             DuongDan = "banh-quy-bo-muoi-bien-bretagne",
-            XuatXu = "PhÃ¡p",
-            ThanhPhan = "Bá»™t mÃ¬ PhÃ¡p, bÆ¡ Bretagne 28%, Ä‘Æ°á»ng, muá»‘i biá»ƒn Fleur de Sel, lÃ²ng Ä‘á» trá»©ng.",
-            CanhBaoDiUng = "Chá»©a gluten, sá»¯a vÃ  trá»©ng.",
+            XuatXu = "Pháp",
+            ThanhPhan = "Bột mì Pháp, bơ Bretagne 28%, đường, muối biển Fleur de Sel, lòng đỏ trứng.",
+            CanhBaoDiUng = "Chứa gluten, sữa và trứng.",
             TrongLuongGram = 320,
-            HanSuDung = "12 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "12 tháng kể từ ngày sản xuất",
             GiaGoc = 390000,
             GiaKhuyenMai = null,
             DangKhuyenMai = false,
@@ -141,7 +141,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = false,
             AnhDaiDienUrl = "/anh/san-pham/banh-quy-phap.jpg",
-            MoTaChiTiet = "Vá»‹ máº·n nháº¹ tinh táº¿ cá»§a muá»‘i biá»ƒn hÃ²a quyá»‡n cÃ¹ng bÆ¡ bÃ©o má»‹n, dÃ¹ng tuyá»‡t vá»i kÃ¨m trÃ  nÃ³ng Ä‘áº§u xuÃ¢n.",
+            MoTaChiTiet = "Vị mặn nhẹ tinh tế của muối biển hòa quyện cùng bơ béo mịn, dùng tuyệt vời kèm trà nóng đầu xuân.",
             SoLuongTon = 60,
             TrangThaiHienThi = true
         });
@@ -150,13 +150,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 3,
             MaLoai = 1,
             MaPhanKhuc = 1,
-            TenSanPham = "BÃ¡nh Quy Langue De Chat Matcha",
+            TenSanPham = "Bánh Quy Langue De Chat Matcha",
             DuongDan = "banh-quy-langue-de-chat-matcha",
-            XuatXu = "Nháº­t Báº£n",
-            ThanhPhan = "LÃ²ng tráº¯ng trá»©ng, bá»™t mÃ¬, bÆ¡ tÆ°Æ¡i, bá»™t matcha Uji, socola tráº¯ng.",
-            CanhBaoDiUng = "Chá»©a trá»©ng, sá»¯a, lÃºa mÃ¬ vÃ  Ä‘áº­u nÃ nh.",
+            XuatXu = "Nhật Bản",
+            ThanhPhan = "Lòng trắng trứng, bột mì, bơ tươi, bột matcha Uji, socola trắng.",
+            CanhBaoDiUng = "Chứa trứng, sữa, lúa mì và đậu nành.",
             TrongLuongGram = 240,
-            HanSuDung = "9 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "9 tháng kể từ ngày sản xuất",
             GiaGoc = 295000,
             GiaKhuyenMai = 259000,
             DangKhuyenMai = true,
@@ -164,7 +164,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = true,
             AnhDaiDienUrl = "/anh/san-pham/banh-matcha-nhat.jpg",
-            MoTaChiTiet = "Lá»›p bÃ¡nh má»ng giÃ²n tan káº¹p nhÃ¢n kem socola tráº¯ng thanh mÃ¡t, mang hÆ°Æ¡ng trÃ  xanh Ä‘áº·c trÆ°ng vÃ¹ng Kyoto.",
+            MoTaChiTiet = "Lớp bánh mỏng giòn tan kẹp nhân kem socola trắng thanh mát, mang hương trà xanh đặc trưng vùng Kyoto.",
             SoLuongTon = 110,
             TrangThaiHienThi = true
         });
@@ -173,13 +173,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 4,
             MaLoai = 2,
             MaPhanKhuc = 3,
-            TenSanPham = "Há»™p Socola Praline Bá»‰ 24 ViÃªn",
+            TenSanPham = "Hộp Socola Praline Bỉ 24 Viên",
             DuongDan = "hop-socola-praline-bi-24-vien",
-            XuatXu = "Bá»‰",
-            ThanhPhan = "BÆ¡ cacao, cacao nguyÃªn cháº¥t 55%, háº¡t phá»‰ rang, kem tÆ°Æ¡i, sá»¯a bá»™t nguyÃªn kem.",
-            CanhBaoDiUng = "Chá»©a sá»¯a, háº¡t phá»‰ vÃ  lecithin Ä‘áº­u nÃ nh.",
+            XuatXu = "Bỉ",
+            ThanhPhan = "Bơ cacao, cacao nguyên chất 55%, hạt phỉ rang, kem tươi, sữa bột nguyên kem.",
+            CanhBaoDiUng = "Chứa sữa, hạt phỉ và lecithin đậu nành.",
             TrongLuongGram = 300,
-            HanSuDung = "10 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "10 tháng kể từ ngày sản xuất",
             GiaGoc = 680000,
             GiaKhuyenMai = 590000,
             DangKhuyenMai = true,
@@ -187,7 +187,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = false,
             LaBanChay = true,
             AnhDaiDienUrl = "/anh/san-pham/socola-bi.jpg",
-            MoTaChiTiet = "Bá»™ sÆ°u táº­p 24 viÃªn praline thá»§ cÃ´ng táº¡o hÃ¬nh nghá»‡ thuáº­t, Ä‘Ã³ng há»™p nam chÃ¢m viá»n vÃ ng sang trá»ng.",
+            MoTaChiTiet = "Bộ sưu tập 24 viên praline thủ công tạo hình nghệ thuật, đóng hộp nam châm viền vàng sang trọng.",
             SoLuongTon = 45,
             TrangThaiHienThi = true
         });
@@ -196,13 +196,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 5,
             MaLoai = 2,
             MaPhanKhuc = 3,
-            TenSanPham = "Socola Truffle VÃ ng 72% Cacao",
+            TenSanPham = "Socola Truffle Vàng 72% Cacao",
             DuongDan = "socola-truffle-vang-72-cacao",
-            XuatXu = "Thá»¥y SÄ©",
-            ThanhPhan = "Khá»‘i cacao 72%, bÆ¡ cacao, kem sá»¯a, bá»™t cacao phá»§ ngoÃ i, chiáº¿t xuáº¥t vani Madagascar.",
-            CanhBaoDiUng = "Chá»©a sá»¯a. CÃ³ thá»ƒ chá»©a váº¿t cÃ¡c loáº¡i háº¡t cÃ¢y.",
+            XuatXu = "Thụy Sĩ",
+            ThanhPhan = "Khối cacao 72%, bơ cacao, kem sữa, bột cacao phủ ngoài, chiết xuất vani Madagascar.",
+            CanhBaoDiUng = "Chứa sữa. Có thể chứa vết các loại hạt cây.",
             TrongLuongGram = 250,
-            HanSuDung = "9 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "9 tháng kể từ ngày sản xuất",
             GiaGoc = 750000,
             GiaKhuyenMai = null,
             DangKhuyenMai = false,
@@ -210,7 +210,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = false,
             AnhDaiDienUrl = "/anh/san-pham/socola-thuy-si.jpg",
-            MoTaChiTiet = "HÆ°Æ¡ng cacao Ä‘áº­m sÃ¢u, háº­u vá»‹ Ä‘áº¯ng thanh vÃ  tan cháº­m nÆ¡i Ä‘áº§u lÆ°á»¡i Ä‘Ãºng chuáº©n nghá»‡ nhÃ¢n Thá»¥y SÄ©.",
+            MoTaChiTiet = "Hương cacao đậm sâu, hậu vị đắng thanh và tan chậm nơi đầu lưỡi đúng chuẩn nghệ nhân Thụy Sĩ.",
             SoLuongTon = 38,
             TrangThaiHienThi = true
         });
@@ -219,13 +219,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 6,
             MaLoai = 2,
             MaPhanKhuc = 2,
-            TenSanPham = "Socola Háº¡t Phá»‰ Gianduja Milan",
+            TenSanPham = "Socola Hạt Phỉ Gianduja Milan",
             DuongDan = "socola-hat-phi-gianduja-milan",
-            XuatXu = "Ã",
-            ThanhPhan = "Socola sá»¯a, háº¡t phá»‰ Piedmont 30%, Ä‘Æ°á»ng, bÆ¡ cacao, vani.",
-            CanhBaoDiUng = "Chá»©a háº¡t phá»‰, sá»¯a vÃ  Ä‘áº­u nÃ nh.",
+            XuatXu = "Ý",
+            ThanhPhan = "Socola sữa, hạt phỉ Piedmont 30%, đường, bơ cacao, vani.",
+            CanhBaoDiUng = "Chứa hạt phỉ, sữa và đậu nành.",
             TrongLuongGram = 220,
-            HanSuDung = "12 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "12 tháng kể từ ngày sản xuất",
             GiaGoc = 460000,
             GiaKhuyenMai = 399000,
             DangKhuyenMai = true,
@@ -233,7 +233,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = false,
             LaBanChay = true,
             AnhDaiDienUrl = "/anh/san-pham/socola-y.jpg",
-            MoTaChiTiet = "ViÃªn Gianduja bÃ©o ngáº­y vá»‹ háº¡t phá»‰ rang thÆ¡m, gÃ³i giáº¥y Ã¡nh kim tinh táº¿ ráº¥t há»£p bÃ y mÃ¢m bÃ¡nh Táº¿t.",
+            MoTaChiTiet = "Viên Gianduja béo ngậy vị hạt phỉ rang thơm, gói giấy ánh kim tinh tế rất hợp bày mâm bánh Tết.",
             SoLuongTon = 72,
             TrangThaiHienThi = true
         });
@@ -242,13 +242,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 7,
             MaLoai = 3,
             MaPhanKhuc = 1,
-            TenSanPham = "Káº¹o Nougat Háº¡nh NhÃ¢n Nam Viá»‡t Quáº¥t",
+            TenSanPham = "Kẹo Nougat Hạnh Nhân Nam Việt Quất",
             DuongDan = "keo-nougat-hanh-nhan-nam-viet-quat",
-            XuatXu = "ÄÃ i Loan",
-            ThanhPhan = "Máº¡ch nha, sá»¯a bá»™t New Zealand, lÃ²ng tráº¯ng trá»©ng, háº¡nh nhÃ¢n rang, nam viá»‡t quáº¥t sáº¥y.",
-            CanhBaoDiUng = "Chá»©a sá»¯a, trá»©ng vÃ  háº¡nh nhÃ¢n.",
+            XuatXu = "Đài Loan",
+            ThanhPhan = "Mạch nha, sữa bột New Zealand, lòng trắng trứng, hạnh nhân rang, nam việt quất sấy.",
+            CanhBaoDiUng = "Chứa sữa, trứng và hạnh nhân.",
             TrongLuongGram = 280,
-            HanSuDung = "8 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "8 tháng kể từ ngày sản xuất",
             GiaGoc = 265000,
             GiaKhuyenMai = 229000,
             DangKhuyenMai = true,
@@ -256,7 +256,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = true,
             AnhDaiDienUrl = "/anh/san-pham/keo-nougat.jpg",
-            MoTaChiTiet = "Äá»™ má»m dáº»o vá»«a pháº£i, khÃ´ng dÃ­nh rÄƒng, vá»‹ ngá»t thanh tá»« sá»¯a tÆ°Æ¡i hÃ²a quyá»‡n vá»‹ chua nháº¹ cá»§a quáº£ má»ng.",
+            MoTaChiTiet = "Độ mềm dẻo vừa phải, không dính răng, vị ngọt thanh từ sữa tươi hòa quyện vị chua nhẹ của quả mọng.",
             SoLuongTon = 140,
             TrangThaiHienThi = true
         });
@@ -265,13 +265,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 8,
             MaLoai = 3,
             MaPhanKhuc = 1,
-            TenSanPham = "Káº¹o Dáº»o TrÃ¡i CÃ¢y Nháº­t Vá»‹ ÄÃ o & Yuzu",
+            TenSanPham = "Kẹo Dẻo Trái Cây Nhật Vị Đào & Yuzu",
             DuongDan = "keo-deo-trai-cay-nhat-dao-yuzu",
-            XuatXu = "Nháº­t Báº£n",
-            ThanhPhan = "NÆ°á»›c Ã©p Ä‘Ã o tráº¯ng, tinh cháº¥t vá» cam yuzu, Ä‘Æ°á»ng, pectin thá»±c váº­t.",
-            CanhBaoDiUng = "KhÃ´ng chá»©a gluten. Sáº£n xuáº¥t trÃªn dÃ¢y chuyá»n cÃ³ sá»­ dá»¥ng sá»¯a.",
+            XuatXu = "Nhật Bản",
+            ThanhPhan = "Nước ép đào trắng, tinh chất vỏ cam yuzu, đường, pectin thực vật.",
+            CanhBaoDiUng = "Không chứa gluten. Sản xuất trên dây chuyền có sử dụng sữa.",
             TrongLuongGram = 180,
-            HanSuDung = "12 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "12 tháng kể từ ngày sản xuất",
             GiaGoc = 185000,
             GiaKhuyenMai = null,
             DangKhuyenMai = false,
@@ -279,7 +279,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = false,
             AnhDaiDienUrl = "/anh/san-pham/keo-trai-cay.jpg",
-            MoTaChiTiet = "HÆ°Æ¡ng trÃ¡i cÃ¢y Nháº­t tÆ°Æ¡i mÃ¡t, lá»›p ngoÃ i phá»§ Ä‘Æ°á»ng má»‹n nháº¹ nhÃ ng Ä‘Æ°á»£c cáº£ ngÆ°á»i lá»›n láº«n tráº» nhá» yÃªu thÃ­ch.",
+            MoTaChiTiet = "Hương trái cây Nhật tươi mát, lớp ngoài phủ đường mịn nhẹ nhàng được cả người lớn lẫn trẻ nhỏ yêu thích.",
             SoLuongTon = 160,
             TrangThaiHienThi = true
         });
@@ -288,13 +288,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 9,
             MaLoai = 3,
             MaPhanKhuc = 2,
-            TenSanPham = "Káº¹o Caramel Muá»‘i BÆ¡ Sá»¯a Normandy",
+            TenSanPham = "Kẹo Caramel Muối Bơ Sữa Normandy",
             DuongDan = "keo-caramel-muoi-bo-sua-normandy",
-            XuatXu = "PhÃ¡p",
-            ThanhPhan = "Kem tÆ°Æ¡i Normandy, bÆ¡ máº·n, Ä‘Æ°á»ng mÃ­a nÃ¢u, siro glucose, muá»‘i GuÃ©rande.",
-            CanhBaoDiUng = "Chá»©a sá»¯a.",
+            XuatXu = "Pháp",
+            ThanhPhan = "Kem tươi Normandy, bơ mặn, đường mía nâu, siro glucose, muối Guérande.",
+            CanhBaoDiUng = "Chứa sữa.",
             TrongLuongGram = 200,
-            HanSuDung = "14 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "14 tháng kể từ ngày sản xuất",
             GiaGoc = 310000,
             GiaKhuyenMai = 275000,
             DangKhuyenMai = true,
@@ -302,7 +302,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = false,
             AnhDaiDienUrl = "/anh/san-pham/keo-caramel.jpg",
-            MoTaChiTiet = "ViÃªn caramel má»m bÃ©o náº¥u cháº­m trong ná»“i Ä‘á»“ng truyá»n thá»‘ng, thÆ¡m lá»«ng vá»‹ bÆ¡ muá»‘i biá»ƒn vÃ¹ng Normandy.",
+            MoTaChiTiet = "Viên caramel mềm béo nấu chậm trong nồi đồng truyền thống, thơm lừng vị bơ muối biển vùng Normandy.",
             SoLuongTon = 64,
             TrangThaiHienThi = true
         });
@@ -311,13 +311,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 10,
             MaLoai = 4,
             MaPhanKhuc = 2,
-            TenSanPham = "Háº¡t Macca Ãšc Ná»©t Vá» Rang Má»™c 350g",
+            TenSanPham = "Hạt Macca Úc Nứt Vỏ Rang Mộc 350g",
             DuongDan = "hat-macca-uc-nut-vo-rang-moc-350g",
-            XuatXu = "Ãšc",
-            ThanhPhan = "100% nhÃ¢n háº¡t macca tuyá»ƒn chá»n vÃ¹ng Queensland, khÃ´ng muá»‘i, khÃ´ng cháº¥t báº£o quáº£n.",
-            CanhBaoDiUng = "Chá»©a háº¡t cÃ¢y (macca).",
+            XuatXu = "Úc",
+            ThanhPhan = "100% nhân hạt macca tuyển chọn vùng Queensland, không muối, không chất bảo quản.",
+            CanhBaoDiUng = "Chứa hạt cây (macca).",
             TrongLuongGram = 350,
-            HanSuDung = "12 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "12 tháng kể từ ngày sản xuất",
             GiaGoc = 360000,
             GiaKhuyenMai = 315000,
             DangKhuyenMai = true,
@@ -325,7 +325,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = false,
             LaBanChay = true,
             AnhDaiDienUrl = "/anh/san-pham/hat-macca.jpg",
-            MoTaChiTiet = "Háº¡t to Ä‘á»u, tÃ¡ch vá» dá»… dÃ ng kÃ¨m dá»¥ng cá»¥ chuyÃªn dá»¥ng. Vá»‹ bÃ©o giÃ²n tá»± nhiÃªn, tá»‘t cho sá»©c khá»e gia Ä‘Ã¬nh.",
+            MoTaChiTiet = "Hạt to đều, tách vỏ dễ dàng kèm dụng cụ chuyên dụng. Vị béo giòn tự nhiên, tốt cho sức khỏe gia đình.",
             SoLuongTon = 95,
             TrangThaiHienThi = true
         });
@@ -334,13 +334,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 11,
             MaLoai = 4,
             MaPhanKhuc = 3,
-            TenSanPham = "Háº¡t Dáº» CÆ°á»i California Há»™p Thiáº¿c",
+            TenSanPham = "Hạt Dẻ Cười California Hộp Thiếc",
             DuongDan = "hat-de-cuoi-california-hop-thiec",
-            XuatXu = "Má»¹",
-            ThanhPhan = "Háº¡t dáº» cÆ°á»i nguyÃªn vá» 99%, muá»‘i biá»ƒn tinh khiáº¿t 1%.",
-            CanhBaoDiUng = "Chá»©a háº¡t dáº» cÆ°á»i (pistachio).",
+            XuatXu = "Mỹ",
+            ThanhPhan = "Hạt dẻ cười nguyên vỏ 99%, muối biển tinh khiết 1%.",
+            CanhBaoDiUng = "Chứa hạt dẻ cười (pistachio).",
             TrongLuongGram = 380,
-            HanSuDung = "12 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "12 tháng kể từ ngày sản xuất",
             GiaGoc = 440000,
             GiaKhuyenMai = null,
             DangKhuyenMai = false,
@@ -348,7 +348,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = false,
             LaBanChay = true,
             AnhDaiDienUrl = "/anh/san-pham/hat-de-cuoi.jpg",
-            MoTaChiTiet = "Háº¡t ná»Ÿ Ä‘á»u xanh mÆ°á»›t, rang khÃ´ giá»¯ nguyÃªn vá»‹ ngá»t bÃ¹i Ä‘áº·c trÆ°ng, khÃ´ng táº©y tráº¯ng.",
+            MoTaChiTiet = "Hạt nở đều xanh mướt, rang khô giữ nguyên vị ngọt bùi đặc trưng, không tẩy trắng.",
             SoLuongTon = 70,
             TrangThaiHienThi = true
         });
@@ -357,13 +357,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 12,
             MaLoai = 4,
             MaPhanKhuc = 1,
-            TenSanPham = "Háº¡nh NhÃ¢n Rang BÆ¡ Máº­t Ong Jeju",
+            TenSanPham = "Hạnh Nhân Rang Bơ Mật Ong Jeju",
             DuongDan = "hanh-nhan-rang-bo-mat-ong-jeju",
-            XuatXu = "HÃ n Quá»‘c",
-            ThanhPhan = "Háº¡nh nhÃ¢n Má»¹, bÆ¡ tÆ°Æ¡i, máº­t ong hoa dáº¡i Ä‘áº£o Jeju, Ä‘Æ°á»ng nÃ¢u.",
-            CanhBaoDiUng = "Chá»©a háº¡nh nhÃ¢n vÃ  sá»¯a.",
+            XuatXu = "Hàn Quốc",
+            ThanhPhan = "Hạnh nhân Mỹ, bơ tươi, mật ong hoa dại đảo Jeju, đường nâu.",
+            CanhBaoDiUng = "Chứa hạnh nhân và sữa.",
             TrongLuongGram = 210,
-            HanSuDung = "10 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "10 tháng kể từ ngày sản xuất",
             GiaGoc = 225000,
             GiaKhuyenMai = 195000,
             DangKhuyenMai = true,
@@ -371,7 +371,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = false,
             AnhDaiDienUrl = "/anh/san-pham/hanh-nhan.jpg",
-            MoTaChiTiet = "Lá»›p Ã¡o bÆ¡ máº­t ong vÃ ng Ã³ng, giÃ²n rá»¥m vÃ  thÆ¡m dá»‹u, mÃ³n Äƒn váº·t cá»±c cuá»‘n dá»‹p sum há»p.",
+            MoTaChiTiet = "Lớp áo bơ mật ong vàng óng, giòn rụm và thơm dịu, món ăn vặt cực cuốn dịp sum họp.",
             SoLuongTon = 125,
             TrangThaiHienThi = true
         });
@@ -380,13 +380,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 13,
             MaLoai = 5,
             MaPhanKhuc = 3,
-            TenSanPham = "TrÃ  Ã” Long Alishan Há»™p SÆ¡n MÃ i",
+            TenSanPham = "Trà Ô Long Alishan Hộp Sơn Mài",
             DuongDan = "tra-o-long-alishan-hop-son-mai",
-            XuatXu = "ÄÃ i Loan",
-            ThanhPhan = "100% bÃºp trÃ  Ã´ long nÃºi cao Alishan thu hoáº¡ch vá»¥ Ä‘Ã´ng.",
-            CanhBaoDiUng = "KhÃ´ng chá»©a cháº¥t gÃ¢y dá»‹ á»©ng phá»• biáº¿n.",
+            XuatXu = "Đài Loan",
+            ThanhPhan = "100% búp trà ô long núi cao Alishan thu hoạch vụ đông.",
+            CanhBaoDiUng = "Không chứa chất gây dị ứng phổ biến.",
             TrongLuongGram = 150,
-            HanSuDung = "24 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "24 tháng kể từ ngày sản xuất",
             GiaGoc = 580000,
             GiaKhuyenMai = 520000,
             DangKhuyenMai = true,
@@ -394,7 +394,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = false,
             AnhDaiDienUrl = "/anh/san-pham/tra-o-long.jpg",
-            MoTaChiTiet = "NÆ°á»›c trÃ  vÃ ng trong sÃ³ng sÃ¡nh, hÆ°Æ¡ng hoa lan dá»‹u nháº¹ vÃ  háº­u ngá»t sÃ¢u, cÃ¢n báº±ng hoÃ n háº£o khi thÆ°á»Ÿng bÃ¡nh.",
+            MoTaChiTiet = "Nước trà vàng trong sóng sánh, hương hoa lan dịu nhẹ và hậu ngọt sâu, cân bằng hoàn hảo khi thưởng bánh.",
             SoLuongTon = 42,
             TrangThaiHienThi = true
         });
@@ -403,13 +403,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 14,
             MaLoai = 5,
             MaPhanKhuc = 2,
-            TenSanPham = "TrÃ  Hoa Há»“ng & Quáº£ Má»ng Anh Quá»‘c",
+            TenSanPham = "Trà Hoa Hồng & Quả Mọng Anh Quốc",
             DuongDan = "tra-hoa-hong-qua-mong-anh-quoc",
             XuatXu = "Anh",
-            ThanhPhan = "Há»“ng trÃ  Ceylon, cÃ¡nh hoa há»“ng Damask, vá» cam khÃ´, hÆ°Æ¡ng quáº£ má»ng tá»± nhiÃªn.",
-            CanhBaoDiUng = "KhÃ´ng chá»©a cháº¥t gÃ¢y dá»‹ á»©ng phá»• biáº¿n.",
+            ThanhPhan = "Hồng trà Ceylon, cánh hoa hồng Damask, vỏ cam khô, hương quả mọng tự nhiên.",
+            CanhBaoDiUng = "Không chứa chất gây dị ứng phổ biến.",
             TrongLuongGram = 120,
-            HanSuDung = "24 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "24 tháng kể từ ngày sản xuất",
             GiaGoc = 370000,
             GiaKhuyenMai = null,
             DangKhuyenMai = false,
@@ -417,7 +417,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = false,
             AnhDaiDienUrl = "/anh/san-pham/tra-anh.jpg",
-            MoTaChiTiet = "Lon thiáº¿c há»a tiáº¿t vintage sang trá»ng, mang phong vá»‹ tiá»‡c trÃ  chiá»u London áº¥m Ã¡p ngÃ y Ä‘áº§u nÄƒm.",
+            MoTaChiTiet = "Lon thiếc họa tiết vintage sang trọng, mang phong vị tiệc trà chiều London ấm áp ngày đầu năm.",
             SoLuongTon = 58,
             TrangThaiHienThi = true
         });
@@ -426,13 +426,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 15,
             MaLoai = 5,
             MaPhanKhuc = 2,
-            TenSanPham = "Bá»™t Matcha Nghiá»n ÄÃ¡ Uji Cao Cáº¥p",
+            TenSanPham = "Bột Matcha Nghiền Đá Uji Cao Cấp",
             DuongDan = "bot-matcha-nghien-da-uji-cao-cap",
-            XuatXu = "Nháº­t Báº£n",
-            ThanhPhan = "100% lÃ¡ trÃ  Tencha vÃ¹ng Uji nghiá»n cháº­m báº±ng cá»‘i Ä‘Ã¡ granite.",
-            CanhBaoDiUng = "KhÃ´ng chá»©a cháº¥t gÃ¢y dá»‹ á»©ng phá»• biáº¿n.",
+            XuatXu = "Nhật Bản",
+            ThanhPhan = "100% lá trà Tencha vùng Uji nghiền chậm bằng cối đá granite.",
+            CanhBaoDiUng = "Không chứa chất gây dị ứng phổ biến.",
             TrongLuongGram = 80,
-            HanSuDung = "12 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "12 tháng kể từ ngày sản xuất",
             GiaGoc = 410000,
             GiaKhuyenMai = 369000,
             DangKhuyenMai = true,
@@ -440,7 +440,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = false,
             AnhDaiDienUrl = "/anh/san-pham/matcha-uji.jpg",
-            MoTaChiTiet = "Sáº¯c xanh ngá»c bÃ­ch tá»± nhiÃªn, vá»‹ umami Ä‘áº­m Ä‘Ã  vÃ  khÃ´ng chÃ¡t gáº¯t, thÃ­ch há»£p pha trÃ  lá»… hoáº·c latte.",
+            MoTaChiTiet = "Sắc xanh ngọc bích tự nhiên, vị umami đậm đà và không chát gắt, thích hợp pha trà lễ hoặc latte.",
             SoLuongTon = 50,
             TrangThaiHienThi = true
         });
@@ -449,13 +449,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 16,
             MaLoai = 6,
             MaPhanKhuc = 1,
-            TenSanPham = "BÃ¡nh Xá»‘p Wafer Kem Háº¡t Phá»‰ Ã",
+            TenSanPham = "Bánh Xốp Wafer Kem Hạt Phỉ Ý",
             DuongDan = "banh-xop-wafer-kem-hat-phi-y",
-            XuatXu = "Ã",
-            ThanhPhan = "Bá»™t mÃ¬, dáº§u dá»«a, Ä‘Æ°á»ng, háº¡t phá»‰ rang 12%, bá»™t whey, cacao Ã­t bÃ©o.",
-            CanhBaoDiUng = "Chá»©a lÃºa mÃ¬, sá»¯a, háº¡t phá»‰ vÃ  Ä‘áº­u nÃ nh.",
+            XuatXu = "Ý",
+            ThanhPhan = "Bột mì, dầu dừa, đường, hạt phỉ rang 12%, bột whey, cacao ít béo.",
+            CanhBaoDiUng = "Chứa lúa mì, sữa, hạt phỉ và đậu nành.",
             TrongLuongGram = 250,
-            HanSuDung = "15 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "15 tháng kể từ ngày sản xuất",
             GiaGoc = 195000,
             GiaKhuyenMai = 169000,
             DangKhuyenMai = true,
@@ -463,7 +463,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = false,
             LaBanChay = true,
             AnhDaiDienUrl = "/anh/san-pham/banh-wafer.jpg",
-            MoTaChiTiet = "NÄƒm lá»›p bÃ¡nh xá»‘p siÃªu giÃ²n xen káº½ kem háº¡t phá»‰ má»‹n mÃ ng, há»™p quÃ  gá»n nháº¹ dá»… phá»‘i vÃ o má»i combo.",
+            MoTaChiTiet = "Năm lớp bánh xốp siêu giòn xen kẽ kem hạt phỉ mịn màng, hộp quà gọn nhẹ dễ phối vào mọi combo.",
             SoLuongTon = 180,
             TrangThaiHienThi = true
         });
@@ -472,13 +472,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 17,
             MaLoai = 6,
             MaPhanKhuc = 2,
-            TenSanPham = "BÃ¡nh Quáº¿ Cuá»™n Phá»§ Socola Äen Äá»©c",
+            TenSanPham = "Bánh Quế Cuộn Phủ Socola Đen Đức",
             DuongDan = "banh-que-cuon-phu-socola-den-duc",
-            XuatXu = "Äá»©c",
-            ThanhPhan = "Bá»™t mÃ¬, socola Ä‘en 42%, bÆ¡, Ä‘Æ°á»ng, trá»©ng, hÆ°Æ¡ng quáº¿ tá»± nhiÃªn.",
-            CanhBaoDiUng = "Chá»©a lÃºa mÃ¬, sá»¯a, trá»©ng vÃ  Ä‘áº­u nÃ nh.",
+            XuatXu = "Đức",
+            ThanhPhan = "Bột mì, socola đen 42%, bơ, đường, trứng, hương quế tự nhiên.",
+            CanhBaoDiUng = "Chứa lúa mì, sữa, trứng và đậu nành.",
             TrongLuongGram = 260,
-            HanSuDung = "12 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "12 tháng kể từ ngày sản xuất",
             GiaGoc = 330000,
             GiaKhuyenMai = null,
             DangKhuyenMai = false,
@@ -486,7 +486,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = true,
             LaBanChay = false,
             AnhDaiDienUrl = "/anh/san-pham/banh-que-duc.jpg",
-            MoTaChiTiet = "Vá» quáº¿ giÃ²n rá»¥m thÆ¡m ná»“ng Ä‘Æ°á»£c nhÃºng ná»­a thanh trong socola Ä‘en má»‹n bÃ³ng chuáº©n vá»‹ Äá»©c.",
+            MoTaChiTiet = "Vỏ quế giòn rụm thơm nồng được nhúng nửa thanh trong socola đen mịn bóng chuẩn vị Đức.",
             SoLuongTon = 68,
             TrangThaiHienThi = true
         });
@@ -495,13 +495,13 @@ public static class KhoiTaoDuLieuMau
             MaSanPham = 18,
             MaLoai = 6,
             MaPhanKhuc = 3,
-            TenSanPham = "Há»™p BÃ¡nh Xá»‘p Mille-Feuille BÆ¡ Vani",
+            TenSanPham = "Hộp Bánh Xốp Mille-Feuille Bơ Vani",
             DuongDan = "hop-banh-xop-mille-feuille-bo-vani",
-            XuatXu = "Nháº­t Báº£n",
-            ThanhPhan = "Bá»™t mÃ¬, bÆ¡ lÃªn men Hokkaido, socola sá»¯a, háº¡t vani, kem phÃ´ mai.",
-            CanhBaoDiUng = "Chá»©a lÃºa mÃ¬, sá»¯a, trá»©ng vÃ  Ä‘áº­u nÃ nh.",
+            XuatXu = "Nhật Bản",
+            ThanhPhan = "Bột mì, bơ lên men Hokkaido, socola sữa, hạt vani, kem phô mai.",
+            CanhBaoDiUng = "Chứa lúa mì, sữa, trứng và đậu nành.",
             TrongLuongGram = 310,
-            HanSuDung = "6 thÃ¡ng ká»ƒ tá»« ngÃ y sáº£n xuáº¥t",
+            HanSuDung = "6 tháng kể từ ngày sản xuất",
             GiaGoc = 560000,
             GiaKhuyenMai = 499000,
             DangKhuyenMai = true,
@@ -509,7 +509,7 @@ public static class KhoiTaoDuLieuMau
             LaHangMoi = false,
             LaBanChay = true,
             AnhDaiDienUrl = "/anh/san-pham/mille-feuille.jpg",
-            MoTaChiTiet = "NgÃ n lá»›p ngÃ n vá»‹ vá»›i Ä‘á»™ giÃ²n tan áº¥n tÆ°á»£ng, phá»§ socola lá»¥a bÃ³ng báº©y dÃ nh riÃªng cho há»™p quÃ  Táº¿t cao cáº¥p.",
+            MoTaChiTiet = "Ngàn lớp ngàn vị với độ giòn tan ấn tượng, phủ socola lụa bóng bẩy dành riêng cho hộp quà Tết cao cấp.",
             SoLuongTon = 52,
             TrangThaiHienThi = true
         });
@@ -524,8 +524,8 @@ public static class KhoiTaoDuLieuMau
         danhSach.Add(new VoHopQua
         {
             MaVoHop = 1,
-            TenVoHop = "Há»™p XuÃ¢n An Khang (4 NgÄƒn)",
-            MoTa = "Há»™p giáº¥y má»¹ thuáº­t Ä‘á» rÆ°á»£u vang kÃ¨m tÃºi xÃ¡ch Ä‘á»“ng bá»™, Ã©p kim logo Táº¿t 2027.",
+            TenVoHop = "Hộp Xuân An Khang (4 Ngăn)",
+            MoTa = "Hộp giấy mỹ thuật đỏ rượu vang kèm túi xách đồng bộ, ép kim logo Tết 2027.",
             SoNganToiDa = 4,
             TrongLuongToiDaGram = 1500,
             GiaVoHop = 120000,
@@ -534,8 +534,8 @@ public static class KhoiTaoDuLieuMau
         danhSach.Add(new VoHopQua
         {
             MaVoHop = 2,
-            TenVoHop = "Há»™p PhÃº QuÃ½ ÄoÃ n ViÃªn (6 NgÄƒn)",
-            MoTa = "Há»™p cá»©ng hai táº§ng lÃ³t lá»¥a vÃ ng kim, cÃ³ ngÄƒn riÃªng Ä‘áº·t thiá»‡p chÃºc Táº¿t viáº¿t tay.",
+            TenVoHop = "Hộp Phú Quý Đoàn Viên (6 Ngăn)",
+            MoTa = "Hộp cứng hai tầng lót lụa vàng kim, có ngăn riêng đặt thiệp chúc Tết viết tay.",
             SoNganToiDa = 6,
             TrongLuongToiDaGram = 2400,
             GiaVoHop = 220000,
@@ -544,8 +544,8 @@ public static class KhoiTaoDuLieuMau
         danhSach.Add(new VoHopQua
         {
             MaVoHop = 3,
-            TenVoHop = "RÆ°Æ¡ng HoÃ ng Kim Doanh Nghiá»‡p (8 NgÄƒn)",
-            MoTa = "RÆ°Æ¡ng gá»— phá»§ sÆ¡n mÃ i cao cáº¥p khÃ³a Ä‘á»“ng, thÃ­ch há»£p lÃ m quÃ  táº·ng Ä‘á»‘i tÃ¡c VIP.",
+            TenVoHop = "Rương Hoàng Kim Doanh Nghiệp (8 Ngăn)",
+            MoTa = "Rương gỗ phủ sơn mài cao cấp khóa đồng, thích hợp làm quà tặng đối tác VIP.",
             SoNganToiDa = 8,
             TrongLuongToiDaGram = 3600,
             GiaVoHop = 480000,
@@ -562,10 +562,10 @@ public static class KhoiTaoDuLieuMau
         danhSach.Add(new ComboMau
         {
             MaCombo = 1,
-            TenCombo = "Combo Lá»™c XuÃ¢n Nháº¹ NhÃ ng",
+            TenCombo = "Combo Lộc Xuân Nhẹ Nhàng",
             DuongDan = "combo-loc-xuan-nhe-nhang",
             MaVoHop = 1,
-            MoTa = "Káº¿t há»£p hÃ i hÃ²a giá»¯a bÃ¡nh quy matcha, káº¹o nougat, háº¡nh nhÃ¢n máº­t ong vÃ  bÃ¡nh wafer Ã.",
+            MoTa = "Kết hợp hài hòa giữa bánh quy matcha, kẹo nougat, hạnh nhân mật ong và bánh wafer Ý.",
             GiaCombo = 890000,
             AnhUrl = "/anh/hop-qua/combo-loc-xuan.jpg",
             DanhSachChiTiet = new List<ChiTietComboMau>
@@ -579,10 +579,10 @@ public static class KhoiTaoDuLieuMau
         danhSach.Add(new ComboMau
         {
             MaCombo = 2,
-            TenCombo = "Combo TrÃ  BÃ¡nh HoÃ ng Gia",
+            TenCombo = "Combo Trà Bánh Hoàng Gia",
             DuongDan = "combo-tra-banh-hoang-gia",
             MaVoHop = 2,
-            MoTa = "Set quÃ  tinh táº¿ cho gia Ä‘Ã¬nh thÆ°á»Ÿng trÃ  sÃ¡ng mÃ¹ng 1: bÃ¡nh quy Äan Máº¡ch, PhÃ¡p, trÃ  Anh vÃ  macca Ãšc.",
+            MoTa = "Set quà tinh tế cho gia đình thưởng trà sáng mùng 1: bánh quy Đan Mạch, Pháp, trà Anh và macca Úc.",
             GiaCombo = 1850000,
             AnhUrl = "/anh/hop-qua/combo-hoang-gia.jpg",
             DanhSachChiTiet = new List<ChiTietComboMau>
@@ -597,10 +597,10 @@ public static class KhoiTaoDuLieuMau
         danhSach.Add(new ComboMau
         {
             MaCombo = 3,
-            TenCombo = "Combo Nghá»‡ NhÃ¢n Socola",
+            TenCombo = "Combo Nghệ Nhân Socola",
             DuongDan = "combo-nghe-nhan-socola",
             MaVoHop = 2,
-            MoTa = "DÃ nh cho tÃ­n Ä‘á»“ cacao thÆ°á»£ng háº¡ng: praline Bá»‰, truffle Thá»¥y SÄ©, gianduja Ã vÃ  bÃ¡nh quáº¿ Äá»©c.",
+            MoTa = "Dành cho tín đồ cacao thượng hạng: praline Bỉ, truffle Thụy Sĩ, gianduja Ý và bánh quế Đức.",
             GiaCombo = 1990000,
             AnhUrl = "/anh/hop-qua/combo-socola.jpg",
             DanhSachChiTiet = new List<ChiTietComboMau>
@@ -614,10 +614,10 @@ public static class KhoiTaoDuLieuMau
         danhSach.Add(new ComboMau
         {
             MaCombo = 4,
-            TenCombo = "Combo Thá»‹nh VÆ°á»£ng VIP 2027",
+            TenCombo = "Combo Thịnh Vượng VIP 2027",
             DuongDan = "combo-thinh-vuong-vip-2027",
             MaVoHop = 3,
-            MoTa = "RÆ°Æ¡ng sÆ¡n mÃ i 8 ngÄƒn phiÃªn báº£n giá»›i háº¡n gá»“m cÃ¡c tuyá»‡t pháº©m chÃ¢u Ã‚u, Nháº­t Báº£n vÃ  ÄÃ i Loan.",
+            MoTa = "Rương sơn mài 8 ngăn phiên bản giới hạn gồm các tuyệt phẩm châu Âu, Nhật Bản và Đài Loan.",
             GiaCombo = 3450000,
             AnhUrl = "/anh/hop-qua/combo-vip.jpg",
             DanhSachChiTiet = new List<ChiTietComboMau>

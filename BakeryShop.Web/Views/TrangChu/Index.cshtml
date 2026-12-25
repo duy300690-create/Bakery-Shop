@@ -1,6 +1,8 @@
-﻿@model TrangChuViewModel
+@model TrangChuViewModel
+@inject DichVuSanPham DichVuSanPhamTrangChu
 @{
-    ViewData["Title"] = "Trang chá»§";
+    ViewData["Title"] = "Trang chủ";
+    List<SanPhamDto> tatCaSpTrangChu = DichVuSanPhamTrangChu.LayTatCaSanPhamDto();
 }
 
 <section class="container pt-3 pt-md-4 pb-3">
@@ -11,25 +13,25 @@
                     <div class="row align-items-center w-100 g-4">
                         <div class="col-lg-7">
                             <span class="nhan-chien-dich mb-3">
-                                <i class="bi bi-stars"></i>Bá»™ sÆ°u táº­p Táº¿t Äinh MÃ¹i 2027
+                                <i class="bi bi-stars"></i>Bộ sưu tập Tết Đinh Mùi 2027
                             </span>
                             <h1 class="font-tieu-de display-5 fw-bold mb-3">
-                                BÃ¡nh Káº¹o Nháº­p Kháº©u<br />GÃ³i Trá»n Vá»‹ XuÃ¢n Sang
+                                Bánh Kẹo Nhập Khẩu<br />Gói Trọn Vị Xuân Sang
                             </h1>
                             <p class="lead fs-6 mb-4" style="color:#F2E9DD;max-width:540px;">
-                                Tuyá»ƒn chá»n bÃ¡nh quy bÆ¡ Äan Máº¡ch, socola nghá»‡ nhÃ¢n Bá»‰, káº¹o nougat ÄÃ i Loan vÃ  trÃ  Ã´ long thÆ°á»£ng háº¡ng â€” tá»± tay phá»‘i há»™p quÃ  mang dáº¥u áº¥n riÃªng cá»§a báº¡n.
+                                Tuyển chọn bánh quy bơ Đan Mạch, socola nghệ nhân Bỉ, kẹo nougat Đài Loan và trà ô long thượng hạng — tự tay phối hộp quà mang dấu ấn riêng của bạn.
                             </p>
                             <div class="d-flex flex-wrap gap-2">
                                 <a href="/hop-qua" class="btn btn-tet-vang">
-                                    <i class="bi bi-box2-heart-fill me-2"></i>Tá»± Ä‘Ã³ng gÃ³i há»™p quÃ 
+                                    <i class="bi bi-box2-heart-fill me-2"></i>Tự đóng gói hộp quà
                                 </a>
                                 <a href="/danh-muc" class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold">
-                                    Xem bá»™ sÆ°u táº­p
+                                    Xem bộ sưu tập
                                 </a>
                             </div>
                         </div>
                         <div class="col-lg-5 text-center d-none d-lg-block">
-                            <img src="/anh/hop-qua/combo-hoang-gia.jpg" alt="Combo TrÃ  BÃ¡nh HoÃ ng Gia" class="img-fluid rounded-4 shadow-lg" style="max-height:310px;border:1px solid rgba(226,195,122,0.5);" />
+                            <img src="/anh/hop-qua/combo-hoang-gia.jpg" alt="Combo Trà Bánh Hoàng Gia" class="img-fluid rounded-4 shadow-lg" style="max-height:310px;border:1px solid rgba(226,195,122,0.5);" />
                         </div>
                     </div>
                 </div>
@@ -40,20 +42,20 @@
                     <div class="row align-items-center w-100 g-4">
                         <div class="col-lg-7">
                             <span class="nhan-chien-dich mb-3">
-                                <i class="bi bi-award"></i>QuÃ  táº·ng doanh nghiá»‡p VIP
+                                <i class="bi bi-award"></i>Quà tặng doanh nghiệp VIP
                             </span>
                             <h2 class="font-tieu-de display-5 fw-bold mb-3">
-                                Socola Praline Bá»‰ &amp;<br />Truffle Thá»¥y SÄ© PhiÃªn Báº£n Táº¿t
+                                Socola Praline Bỉ &amp;<br />Truffle Thụy Sĩ Phiên Bản Tết
                             </h2>
                             <p class="lead fs-6 mb-4" style="color:#F2E9DD;max-width:540px;">
-                                RÆ°Æ¡ng gá»— sÆ¡n mÃ i 8 ngÄƒn khÃ³a Ä‘á»“ng sang trá»ng, thÃ­ch há»£p tri Ã¢n Ä‘á»‘i tÃ¡c vÃ  khÃ¡ch hÃ ng thÃ¢n thiáº¿t dá»‹p Ä‘áº§u nÄƒm má»›i 2027.
+                                Rương gỗ sơn mài 8 ngăn khóa đồng sang trọng, thích hợp tri ân đối tác và khách hàng thân thiết dịp đầu năm mới 2027.
                             </p>
                             <a href="/danh-muc?phanKhuc=doanh-nghiep-vip" class="btn btn-tet-vang">
-                                KhÃ¡m phÃ¡ dÃ²ng VIP
+                                Khám phá dòng VIP
                             </a>
                         </div>
                         <div class="col-lg-5 text-center d-none d-lg-block">
-                            <img src="/anh/hop-qua/combo-vip.jpg" alt="Combo Thá»‹nh VÆ°á»£ng VIP 2027" class="img-fluid rounded-4 shadow-lg" style="max-height:310px;border:1px solid rgba(226,195,122,0.5);" />
+                            <img src="/anh/hop-qua/combo-vip.jpg" alt="Combo Thịnh Vượng VIP 2027" class="img-fluid rounded-4 shadow-lg" style="max-height:310px;border:1px solid rgba(226,195,122,0.5);" />
                         </div>
                     </div>
                 </div>
@@ -64,20 +66,20 @@
                     <div class="row align-items-center w-100 g-4">
                         <div class="col-lg-7">
                             <span class="nhan-chien-dich mb-3">
-                                <i class="bi bi-flower1"></i>HÆ°Æ¡ng vá»‹ má»›i mÃ¹a XuÃ¢n
+                                <i class="bi bi-flower1"></i>Hương vị mới mùa Xuân
                             </span>
                             <h2 class="font-tieu-de display-5 fw-bold mb-3">
-                                TrÃ  Ã” Long Alishan &amp;<br />Matcha Uji ThÆ°á»Ÿng XuÃ¢n
+                                Trà Ô Long Alishan &amp;<br />Matcha Uji Thưởng Xuân
                             </h2>
                             <p class="lead fs-6 mb-4" style="color:#F2E9DD;max-width:540px;">
-                                CÃ¢n báº±ng vá»‹ ngá»t tinh táº¿ cá»§a bÃ¡nh quy bÆ¡ chÃ¢u Ã‚u vá»›i tÃ¡ch trÃ  nÃ³ng thanh dá»‹u hÆ°Æ¡ng hoa Ä‘áº§u nÄƒm.
+                                Cân bằng vị ngọt tinh tế của bánh quy bơ châu Âu với tách trà nóng thanh dịu hương hoa đầu năm.
                             </p>
                             <a href="/danh-muc?loai=tra-matcha" class="btn btn-tet-vang">
-                                Xem trÃ  &amp; matcha
+                                Xem trà &amp; matcha
                             </a>
                         </div>
                         <div class="col-lg-5 text-center d-none d-lg-block">
-                            <img src="/anh/san-pham/tra-o-long.jpg" alt="TrÃ  Ã” Long Alishan" class="img-fluid rounded-4 shadow-lg" style="max-height:310px;border:1px solid rgba(226,195,122,0.5);" />
+                            <img src="/anh/san-pham/tra-o-long.jpg" alt="Trà Ô Long Alishan" class="img-fluid rounded-4 shadow-lg" style="max-height:310px;border:1px solid rgba(226,195,122,0.5);" />
                         </div>
                     </div>
                 </div>
@@ -96,8 +98,8 @@
             <div class="p-3 rounded-4 bg-white border h-100 d-flex align-items-center gap-3">
                 <i class="bi bi-patch-check-fill fs-3" style="color:#8B1E2D;"></i>
                 <div>
-                    <div class="fw-bold small">ChÃ­nh ngáº¡ch 100%</div>
-                    <div class="text-muted" style="font-size:0.75rem;">Äáº§y Ä‘á»§ xuáº¥t xá»© &amp; HSD</div>
+                    <div class="fw-bold small">Chính ngạch 100%</div>
+                    <div class="text-muted" style="font-size:0.75rem;">Đầy đủ xuất xứ &amp; HSD</div>
                 </div>
             </div>
         </div>
@@ -105,8 +107,8 @@
             <div class="p-3 rounded-4 bg-white border h-100 d-flex align-items-center gap-3">
                 <i class="bi bi-box2-heart-fill fs-3" style="color:#C8A252;"></i>
                 <div>
-                    <div class="fw-bold small">ÄÃ³ng há»™p theo Ã½ thÃ­ch</div>
-                    <div class="text-muted" style="font-size:0.75rem;">TÃ¹y chá»n 4, 6, 8 ngÄƒn</div>
+                    <div class="fw-bold small">Đóng hộp theo ý thích</div>
+                    <div class="text-muted" style="font-size:0.75rem;">Tùy chọn 4, 6, 8 ngăn</div>
                 </div>
             </div>
         </div>
@@ -114,8 +116,8 @@
             <div class="p-3 rounded-4 bg-white border h-100 d-flex align-items-center gap-3">
                 <i class="bi bi-envelope-paper-heart-fill fs-3" style="color:#8B1E2D;"></i>
                 <div>
-                    <div class="fw-bold small">Thiá»‡p chÃºc Táº¿t riÃªng</div>
-                    <div class="text-muted" style="font-size:0.75rem;">Miá»…n phÃ­ in lá»i chÃºc</div>
+                    <div class="fw-bold small">Thiệp chúc Tết riêng</div>
+                    <div class="text-muted" style="font-size:0.75rem;">Miễn phí in lời chúc</div>
                 </div>
             </div>
         </div>
@@ -123,8 +125,8 @@
             <div class="p-3 rounded-4 bg-white border h-100 d-flex align-items-center gap-3">
                 <i class="bi bi-truck fs-3" style="color:#C8A252;"></i>
                 <div>
-                    <div class="fw-bold small">Giao nhanh toÃ n quá»‘c</div>
-                    <div class="text-muted" style="font-size:0.75rem;">ÄÃ³ng gÃ³i chá»‘ng sá»‘c</div>
+                    <div class="fw-bold small">Giao nhanh toàn quốc</div>
+                    <div class="text-muted" style="font-size:0.75rem;">Đóng gói chống sốc</div>
                 </div>
             </div>
         </div>
@@ -135,9 +137,9 @@
     @await Component.InvokeAsync("KeSanPham", new { duLieuKe = new KeSanPhamViewModel
     {
         MaVungId = "ke-noi-bat",
-        NhanBadge = "TÃ¢m Ä‘iá»ƒm Táº¿t 2027",
-        TieuDeKe = "Sáº£n pháº©m ná»•i báº­t",
-        PhuDeKe = "Nhá»¯ng tuyá»‡t pháº©m bÃ¡nh quy, socola vÃ  trÃ  Ä‘Æ°á»£c yÃªu thÃ­ch nháº¥t mÃ¹a lá»… há»™i.",
+        NhanBadge = "Tâm điểm Tết 2027",
+        TieuDeKe = "Sản phẩm nổi bật",
+        PhuDeKe = "Những tuyệt phẩm bánh quy, socola và trà được yêu thích nhất mùa lễ hội.",
         DuongDanXemThem = "/danh-muc?nhom=noi-bat",
         DanhSachSanPham = Model.DanhSachNoiBat
     }})
@@ -145,9 +147,9 @@
     @await Component.InvokeAsync("KeSanPham", new { duLieuKe = new KeSanPhamViewModel
     {
         MaVungId = "ke-hang-moi",
-        NhanBadge = "Vá»«a cáº­p báº¿n",
-        TieuDeKe = "HÃ ng má»›i vá»",
-        PhuDeKe = "LÃ´ bÃ¡nh káº¹o nháº­p kháº©u má»›i nháº¥t dÃ nh riÃªng cho bÃ n trÃ  XuÃ¢n Äinh MÃ¹i.",
+        NhanBadge = "Vừa cập bến",
+        TieuDeKe = "Hàng mới về",
+        PhuDeKe = "Lô bánh kẹo nhập khẩu mới nhất dành riêng cho bàn trà Xuân Đinh Mùi.",
         DuongDanXemThem = "/danh-muc?nhom=hang-moi",
         DanhSachSanPham = Model.DanhSachHangMoi
     }})
@@ -157,16 +159,16 @@
         <div class="row align-items-center g-4">
             <div class="col-lg-8">
                 <span class="nhan-chien-dich mb-2">
-                    <i class="bi bi-magic"></i>Tráº£i nghiá»‡m cÃ¡ nhÃ¢n hÃ³a
+                    <i class="bi bi-magic"></i>Trải nghiệm cá nhân hóa
                 </span>
-                <h2 class="font-tieu-de display-6 fw-bold mb-2">Tá»± tay phá»‘i há»™p quÃ  Táº¿t mang dáº¥u áº¥n riÃªng</h2>
+                <h2 class="font-tieu-de display-6 fw-bold mb-2">Tự tay phối hộp quà Tết mang dấu ấn riêng</h2>
                 <p class="mb-0" style="color:#F1E6D8;max-width:600px;">
-                    Chá»n vá» há»™p 4 ngÄƒn, 6 ngÄƒn hoáº·c RÆ°Æ¡ng sÆ¡n mÃ i 8 ngÄƒn. Xáº¿p tá»«ng mÃ³n bÃ¡nh káº¹o nháº­p kháº©u báº¡n thÃ­ch, há»‡ thá»‘ng tá»± tÃ­nh trá»ng lÆ°á»£ng, sá»‘ ngÄƒn cÃ²n trá»‘ng vÃ  tá»•ng chi phÃ­ ngay láº­p tá»©c.
+                    Chọn vỏ hộp 4 ngăn, 6 ngăn hoặc Rương sơn mài 8 ngăn. Xếp từng món bánh kẹo nhập khẩu bạn thích, hệ thống tự tính trọng lượng, số ngăn còn trống và tổng chi phí ngay lập tức.
                 </p>
             </div>
             <div class="col-lg-4 text-lg-end">
                 <a href="/hop-qua" class="btn btn-tet-vang btn-lg">
-                    <i class="bi bi-box2-heart-fill me-2"></i>Má»Ÿ trÃ¬nh dá»±ng há»™p quÃ 
+                    <i class="bi bi-box2-heart-fill me-2"></i>Mở trình dựng hộp quà
                 </a>
             </div>
         </div>
@@ -175,9 +177,9 @@
     @await Component.InvokeAsync("KeSanPham", new { duLieuKe = new KeSanPhamViewModel
     {
         MaVungId = "ke-loai-moi",
-        NhanBadge = "DÃ²ng má»›i 2027",
-        TieuDeKe = "Loáº¡i má»›i ra máº¯t",
-        PhuDeKe = "Káº¹o má»m Nougat, caramel PhÃ¡p vÃ  trÃ  thÆ°á»Ÿng xuÃ¢n vá»«a Ä‘Æ°á»£c bá»• sung nÄƒm nay.",
+        NhanBadge = "Dòng mới 2027",
+        TieuDeKe = "Loại mới ra mắt",
+        PhuDeKe = "Kẹo mềm Nougat, caramel Pháp và trà thưởng xuân vừa được bổ sung năm nay.",
         DuongDanXemThem = "/danh-muc?nhom=loai-moi",
         DanhSachSanPham = Model.DanhSachLoaiMoi
     }})
@@ -185,9 +187,9 @@
     @await Component.InvokeAsync("KeSanPham", new { duLieuKe = new KeSanPhamViewModel
     {
         MaVungId = "ke-ban-chay",
-        NhanBadge = "Æ¯a chuá»™ng nháº¥t",
-        TieuDeKe = "Sáº£n pháº©m bÃ¡n cháº¡y",
-        PhuDeKe = "Gá»£i Ã½ an toÃ n vÃ  tinh táº¿ Ä‘á»ƒ biáº¿u gia Ä‘Ã¬nh, báº¡n bÃ¨ vÃ  Ä‘á»“ng nghiá»‡p.",
+        NhanBadge = "Ưa chuộng nhất",
+        TieuDeKe = "Sản phẩm bán chạy",
+        PhuDeKe = "Gợi ý an toàn và tinh tế để biếu gia đình, bạn bè và đồng nghiệp.",
         DuongDanXemThem = "/danh-muc?nhom=ban-chay",
         DanhSachSanPham = Model.DanhSachBanChay
     }})
@@ -196,26 +198,93 @@
     <section class="py-4 py-md-5">
         <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-4">
             <div class="tieu-de-ke-vung">
-                <span class="badge rounded-pill mb-1" style="background-color:rgba(200,162,82,0.2);color:#5E111C;">Gá»£i Ã½ nhanh</span>
-                <h2 class="font-tieu-de h3 mb-1">GÃ³i quÃ  Táº¿t Ä‘Ã³ng sáºµn</h2>
-                <p class="text-muted small mb-0">CÃ¡c bá»™ combo phá»‘i sáºµn cÃ¢n Ä‘á»‘i cáº£ hÆ°Æ¡ng vá»‹ láº«n tháº©m má»¹.</p>
+                <span class="badge rounded-pill mb-1" style="background-color:rgba(200,162,82,0.2);color:#5E111C;">Gợi ý nhanh</span>
+                <h2 class="font-tieu-de h3 mb-1">Gói quà Tết đóng sẵn</h2>
+                <p class="text-muted small mb-0">Các bộ combo phối sẵn cân đối cả hương vị lẫn thẩm mỹ.</p>
             </div>
-            <a href="/hop-qua" class="btn btn-sm btn-tet-vien">Tá»± phá»‘i há»™p khÃ¡c</a>
+            <a href="/hop-qua" class="btn btn-sm btn-tet-vien">Tự phối hộp khác</a>
         </div>
         <div class="row g-3 g-md-4">
             @foreach (ComboMau combo in Model.DanhSachComboMau)
             {
+                List<SanPhamDto> danhSachSpTrongHop = new List<SanPhamDto>();
+                for (int i = 0; i < combo.DanhSachChiTiet.Count; i++)
+                {
+                    int maSpTim = combo.DanhSachChiTiet[i].MaSanPham;
+                    for (int j = 0; j < tatCaSpTrangChu.Count; j++)
+                    {
+                        if (tatCaSpTrangChu[j].MaSanPham == maSpTim)
+                        {
+                            danhSachSpTrongHop.Add(tatCaSpTrangChu[j]);
+                            break;
+                        }
+                    }
+                }
+
+                string anh1 = combo.AnhUrl;
+                string ten1 = combo.TenCombo;
+                string phu1 = "Hình hộp quà tổng quan";
+                string anh2 = combo.AnhUrl;
+                string ten2 = "";
+                string phu2 = "";
+                string anh3 = combo.AnhUrl;
+                string ten3 = "";
+                string phu3 = "";
+
+                if (danhSachSpTrongHop.Count > 0)
+                {
+                    anh1 = danhSachSpTrongHop[0].AnhDaiDienUrl;
+                    ten1 = danhSachSpTrongHop[0].TenSanPham;
+                    phu1 = danhSachSpTrongHop[0].XuatXu + " · " + danhSachSpTrongHop[0].TrongLuongGram + "g · " + DichVuTinhGia.DinhDangTienVnd(danhSachSpTrongHop[0].GiaBanCuoi);
+                }
+                if (danhSachSpTrongHop.Count > 1)
+                {
+                    anh2 = danhSachSpTrongHop[1].AnhDaiDienUrl;
+                    ten2 = danhSachSpTrongHop[1].TenSanPham;
+                    phu2 = danhSachSpTrongHop[1].XuatXu + " · " + danhSachSpTrongHop[1].TrongLuongGram + "g · " + DichVuTinhGia.DinhDangTienVnd(danhSachSpTrongHop[1].GiaBanCuoi);
+                }
+                if (danhSachSpTrongHop.Count > 2)
+                {
+                    anh3 = danhSachSpTrongHop[2].AnhDaiDienUrl;
+                    ten3 = danhSachSpTrongHop[2].TenSanPham;
+                    phu3 = danhSachSpTrongHop[2].XuatXu + " · " + danhSachSpTrongHop[2].TrongLuongGram + "g · " + DichVuTinhGia.DinhDangTienVnd(danhSachSpTrongHop[2].GiaBanCuoi);
+                }
+
+                string tenCacMon = string.Empty;
+                for (int i = 0; i < danhSachSpTrongHop.Count; i++)
+                {
+                    if (tenCacMon.Length > 0)
+                    {
+                        tenCacMon = tenCacMon + "|";
+                    }
+                    tenCacMon = tenCacMon + danhSachSpTrongHop[i].TenSanPham + " (" + danhSachSpTrongHop[i].TrongLuongGram + "g)";
+                }
+
                 <div class="col-md-6 col-lg-3">
                     <div class="the-san-pham">
-                        <div class="khung-anh-san-pham">
+                        <div class="khung-anh-san-pham khung-anh-combo-click nut-mo-chi-tiet-combo"
+                             data-bs-toggle="modal"
+                             data-bs-target="#hopChiTietComboModal"
+                             data-ten-combo="@combo.TenCombo"
+                             data-mo-ta="@combo.MoTa"
+                             data-gia="@DichVuTinhGia.DinhDangTienVnd(combo.GiaCombo)"
+                             data-anh-chinh="@combo.AnhUrl"
+                             data-ma-vo="@combo.MaVoHop"
+                             data-anh1="@anh1" data-ten1="@ten1" data-phu1="@phu1"
+                             data-anh2="@anh2" data-ten2="@ten2" data-phu2="@phu2"
+                             data-anh3="@anh3" data-ten3="@ten3" data-phu3="@phu3"
+                             data-danh-sach="@tenCacMon">
                             <img src="@combo.AnhUrl" alt="@combo.TenCombo" loading="lazy" />
+                            <span class="nhan-xem-ben-trong">
+                                <i class="bi bi-images me-1"></i>Xem 3 món bên trong
+                            </span>
                         </div>
                         <div class="p-3 d-flex flex-column flex-grow-1">
                             <h3 class="fs-6 fw-bold mb-1">@combo.TenCombo</h3>
                             <p class="text-muted small mb-3">@combo.MoTa</p>
-                            <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <div class="mt-auto d-flex justify-content-between align-items-center gap-2">
                                 <span class="gia-ban-chinh">@DichVuTinhGia.DinhDangTienVnd(combo.GiaCombo)</span>
-                                <a href="/hop-qua?maVoHop=@combo.MaVoHop" class="btn btn-sm btn-tet-chinh">Chá»n máº«u</a>
+                                <a href="/hop-qua?maVoHop=@combo.MaVoHop" class="btn btn-sm btn-tet-chinh">Chọn mẫu</a>
                             </div>
                         </div>
                     </div>
@@ -223,6 +292,74 @@
             }
         </div>
     </section>
+</div>
+
+<!-- Modal xem chi tiet ben trong hop qua (co 3 anh nho bam de xem) -->
+<div class="modal fade" id="hopChiTietComboModal" tabindex="-1" aria-labelledby="tieuDeComboModal" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 overflow-hidden shadow-lg" style="background-color:#FAF6F0;">
+            <div class="modal-header border-bottom" style="background-color:#FFFFFF;">
+                <div>
+                    <span class="badge rounded-pill mb-1" style="background-color:rgba(139,30,45,0.1);color:#8B1E2D;">Chi tiết bên trong hộp quà</span>
+                    <h2 class="modal-title font-tieu-de h4 mb-0" id="tieuDeComboModal" style="color:#231F20;">Tên combo</h2>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+            </div>
+            <div class="modal-body p-3 p-md-4">
+                <div class="row g-4">
+                    <div class="col-md-7">
+                        <div class="rounded-4 overflow-hidden border bg-white mb-2">
+                            <img id="anhChinhComboModal" src="" alt="" class="w-100" style="aspect-ratio:5/4;object-fit:cover;" />
+                        </div>
+                        <div id="chuThichAnhModal" class="small px-2 py-2 rounded-3 bg-white border mb-3">
+                            <strong id="tenAnhDangXemModal" style="color:#8B1E2D;"></strong>
+                            <div id="phuAnhDangXemModal" class="text-muted"></div>
+                        </div>
+
+                        <div class="small fw-semibold mb-2 text-uppercase" style="color:#635B58;letter-spacing:0.04em;">
+                            Bấm 3 hình nhỏ bên dưới để xem từng món trong hộp:
+                        </div>
+                        <div class="row g-2" id="khung3AnhNhoModal">
+                            <div class="col-4">
+                                <button type="button" class="anh-nho-hop-qua dang-chon" id="nutAnhNho1">
+                                    <img id="imgAnhNho1" src="" alt="" />
+                                    <div class="p-1 small fw-semibold text-truncate text-center" id="nhanAnhNho1"></div>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button type="button" class="anh-nho-hop-qua" id="nutAnhNho2">
+                                    <img id="imgAnhNho2" src="" alt="" />
+                                    <div class="p-1 small fw-semibold text-truncate text-center" id="nhanAnhNho2"></div>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button type="button" class="anh-nho-hop-qua" id="nutAnhNho3">
+                                    <img id="imgAnhNho3" src="" alt="" />
+                                    <div class="p-1 small fw-semibold text-truncate text-center" id="nhanAnhNho3"></div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-5 d-flex flex-column">
+                        <p id="moTaComboModal" class="small text-secondary mb-3"></p>
+                        <div class="fs-4 fw-bold mb-3" id="giaComboModal" style="color:#8B1E2D;"></div>
+
+                        <div class="p-3 rounded-4 bg-white border mb-3 flex-grow-1">
+                            <div class="fw-bold small mb-2" style="color:#231F20;">
+                                <i class="bi bi-box2-heart me-1" style="color:#8B1E2D;"></i>Thành phần trong hộp:
+                            </div>
+                            <ul id="danhSachMonTrongHopModal" class="small mb-0 ps-3 d-flex flex-column gap-1"></ul>
+                        </div>
+
+                        <a id="nutChonComboModal" href="/hop-qua" class="btn btn-tet-chinh w-100">
+                            <i class="bi bi-gift-fill me-2"></i>Chọn mẫu hộp này
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
 
 @section Scripts {
@@ -243,6 +380,97 @@
                         nextEl: ".swiper-button-next",
                         prevEl: ".swiper-button-prev"
                     }
+                });
+            }
+
+            function datAnhDangXem(duongDan, ten, phu, chiSoNut) {
+                const anhChinh = document.getElementById("anhChinhComboModal");
+                const tenNhan = document.getElementById("tenAnhDangXemModal");
+                const phuNhan = document.getElementById("phuAnhDangXemModal");
+
+                if (anhChinh != null) {
+                    anhChinh.src = duongDan;
+                    anhChinh.alt = ten;
+                }
+                if (tenNhan != null) {
+                    tenNhan.textContent = ten;
+                }
+                if (phuNhan != null) {
+                    phuNhan.textContent = phu;
+                }
+
+                for (let k = 1; k <= 3; k++) {
+                    const nut = document.getElementById("nutAnhNho" + k);
+                    if (nut != null) {
+                        if (k === chiSoNut) {
+                            nut.classList.add("dang-chon");
+                        } else {
+                            nut.classList.remove("dang-chon");
+                        }
+                    }
+                }
+            }
+
+            const cacTheCombo = document.querySelectorAll(".nut-mo-chi-tiet-combo");
+            for (let i = 0; i < cacTheCombo.length; i++) {
+                cacTheCombo[i].addEventListener("click", function () {
+                    const tenCombo = this.getAttribute("data-ten-combo");
+                    const moTa = this.getAttribute("data-mo-ta");
+                    const gia = this.getAttribute("data-gia");
+                    const maVo = this.getAttribute("data-ma-vo");
+                    const anhChinhUrl = this.getAttribute("data-anh-chinh");
+                    const chuoiDanhSach = this.getAttribute("data-danh-sach");
+
+                    document.getElementById("tieuDeComboModal").textContent = tenCombo;
+                    document.getElementById("moTaComboModal").textContent = moTa;
+                    document.getElementById("giaComboModal").textContent = gia;
+                    document.getElementById("nutChonComboModal").href = "/hop-qua?maVoHop=" + maVo;
+
+                    const khungDanhSach = document.getElementById("danhSachMonTrongHopModal");
+                    khungDanhSach.innerHTML = "";
+                    if (chuoiDanhSach != null && chuoiDanhSach !== "") {
+                        const cacMon = chuoiDanhSach.split("|");
+                        for (let m = 0; m < cacMon.length; m++) {
+                            const li = document.createElement("li");
+                            li.textContent = cacMon[m];
+                            khungDanhSach.appendChild(li);
+                        }
+                    }
+
+                    const duLieuNho = [
+                        {
+                            anh: this.getAttribute("data-anh1"),
+                            ten: this.getAttribute("data-ten1"),
+                            phu: this.getAttribute("data-phu1")
+                        },
+                        {
+                            anh: this.getAttribute("data-anh2"),
+                            ten: this.getAttribute("data-ten2"),
+                            phu: this.getAttribute("data-phu2")
+                        },
+                        {
+                            anh: this.getAttribute("data-anh3"),
+                            ten: this.getAttribute("data-ten3"),
+                            phu: this.getAttribute("data-phu3")
+                        }
+                    ];
+
+                    for (let k = 1; k <= 3; k++) {
+                        const item = duLieuNho[k - 1];
+                        const imgEl = document.getElementById("imgAnhNho" + k);
+                        const nhanEl = document.getElementById("nhanAnhNho" + k);
+                        const nutEl = document.getElementById("nutAnhNho" + k);
+
+                        imgEl.src = item.anh;
+                        imgEl.alt = item.ten;
+                        nhanEl.textContent = item.ten;
+
+                        nutEl.onclick = function () {
+                            datAnhDangXem(item.anh, item.ten, item.phu, k);
+                        };
+                    }
+
+                    datAnhDangXem(anhChinhUrl, tenCombo, "Bấm vào 3 hình nhỏ bên dưới để xem chi tiết từng món bên trong hộp.", 0);
                 });
             }
         });
