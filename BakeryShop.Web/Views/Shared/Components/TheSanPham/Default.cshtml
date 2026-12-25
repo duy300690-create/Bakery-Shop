@@ -1,0 +1,65 @@
+@model SanPhamDto
+<article class="the-san-pham">
+    <a href="/san-pham/@Model.DuongDan" class="khung-anh-san-pham d-block text-decoration-none">
+        <img src="@Model.AnhDaiDienUrl" alt="@Model.TenSanPham" loading="lazy" />
+        @if (Model.DangKhuyenMai == true && Model.PhanTramGiam > 0)
+        {
+            <span class="nhan-giam-gia">-@Model.PhanTramGiam%</span>
+        }
+        <span class="nhan-xuat-xu">
+            <i class="bi bi-globe2 me-1" style="color:#8B1E2D;"></i>@Model.XuatXu
+        </span>
+    </a>
+
+    <div class="p-3 d-flex flex-column flex-grow-1">
+        <div class="d-flex justify-content-between align-items-center mb-1">
+            <span class="text-uppercase fw-semibold" style="font-size:0.7rem;color:#C8A252;letter-spacing:0.04em;">
+                @Model.TenPhanKhuc
+            </span>
+            <span class="text-muted" style="font-size:0.74rem;">@Model.TrongLuongGram g</span>
+        </div>
+
+        <h3 class="fs-6 fw-bold mb-2 lh-sm">
+            <a href="/san-pham/@Model.DuongDan" class="text-decoration-none" style="color:#231F20;">
+                @Model.TenSanPham
+            </a>
+        </h3>
+
+        <div class="mt-auto">
+            <div class="d-flex align-items-baseline gap-2 mb-3">
+                <span class="gia-ban-chinh">@DichVuTinhGia.DinhDangTienVnd(Model.GiaBanCuoi)</span>
+                @if (Model.DangKhuyenMai == true)
+                {
+                    <span class="gia-goc-gach">@DichVuTinhGia.DinhDangTienVnd(Model.GiaGoc)</span>
+                }
+            </div>
+
+            <div class="d-flex gap-2">
+                <a href="/san-pham/@Model.DuongDan" class="btn btn-sm btn-outline-secondary rounded-pill flex-grow-1">
+                    Chi tiết
+                </a>
+                <button type="button"
+                        class="btn btn-sm btn-tet-chinh px-2 nut-them-gio"
+                        title="Thêm vào giỏ hàng"
+                        data-ma="@Model.MaSanPham"
+                        data-ten="@Model.TenSanPham"
+                        data-gia="@Model.GiaBanCuoi"
+                        data-gram="@Model.TrongLuongGram"
+                        data-anh="@Model.AnhDaiDienUrl"
+                        data-duong-dan="@Model.DuongDan">
+                    <i class="bi bi-bag-plus"></i>
+                </button>
+                <button type="button"
+                        class="btn btn-sm btn-tet-vang px-2 nut-them-hop-qua"
+                        title="Thêm vào hộp quà tự chọn"
+                        data-ma="@Model.MaSanPham"
+                        data-ten="@Model.TenSanPham"
+                        data-gia="@Model.GiaBanCuoi"
+                        data-gram="@Model.TrongLuongGram"
+                        data-anh="@Model.AnhDaiDienUrl">
+                    <i class="bi bi-box2-heart"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</article>

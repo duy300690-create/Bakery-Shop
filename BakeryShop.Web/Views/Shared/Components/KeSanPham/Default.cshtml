@@ -1,0 +1,30 @@
+@model KeSanPhamViewModel
+<section class="py-4 py-md-5" id="@Model.MaVungId">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-4">
+        <div class="tieu-de-ke-vung">
+            @if (string.IsNullOrWhiteSpace(Model.NhanBadge) == false)
+            {
+                <span class="badge rounded-pill mb-1" style="background-color:rgba(139,30,45,0.1);color:#8B1E2D;">
+                    @Model.NhanBadge
+                </span>
+            }
+            <h2 class="font-tieu-de h3 mb-1" style="color:#231F20;">@Model.TieuDeKe</h2>
+            <p class="text-muted small mb-0">@Model.PhuDeKe</p>
+        </div>
+        @if (string.IsNullOrWhiteSpace(Model.DuongDanXemThem) == false)
+        {
+            <a href="@Model.DuongDanXemThem" class="btn btn-sm btn-tet-vien">
+                Xem tất cả <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+        }
+    </div>
+
+    <div class="row g-3 g-md-4">
+        @foreach (SanPhamDto sanPham in Model.DanhSachSanPham)
+        {
+            <div class="col-6 col-lg-3">
+                @await Component.InvokeAsync("TheSanPham", new { sanPham = sanPham })
+            </div>
+        }
+    </div>
+</section>

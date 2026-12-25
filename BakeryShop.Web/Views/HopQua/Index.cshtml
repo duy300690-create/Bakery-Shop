@@ -1,0 +1,170 @@
+@model HopQuaViewModel
+@{
+    ViewData["Title"] = "Tự đóng gói hộp quà Tết 2027";
+}
+
+<div class="container py-4 py-md-5" id="khungTrinhDungHopQua">
+    <div class="tieu-de-ke-vung mb-4">
+        <span class="text-uppercase small fw-bold" style="color:#8B1E2D;">Dịch vụ cá nhân hóa</span>
+        <h1 class="font-tieu-de h2 mb-1">Trình dựng hộp quà Tết 2027</h1>
+        <p class="text-muted small mb-0">
+            Chọn vỏ hộp, xếp từng sản phẩm vào ngăn và ghi lời chúc. Nháp hộp quà được lưu tự động trên trình duyệt và gửi qua form POST thông thường (không dùng API).
+        </p>
+    </div>
+
+    @if (Model.DaGuiThanhCong == true)
+    {
+        <input type="hidden" id="coXoaHopQuaSauGui" value="true" />
+        <div class="alert border-0 shadow-sm rounded-4 p-4 mb-4" style="background-color:#EAF7EE;color:#1D5C31;">
+            <h2 class="h5 fw-bold mb-2"><i class="bi bi-check-circle-fill me-2"></i>Đã ghi nhận yêu cầu đóng gói hộp quà!</h2>
+            <p class="mb-2">Mã yêu cầu tạm: <strong>@Model.MaDonTam</strong> · Người đặt: <strong>@Model.BieuMauDat.HoTenKhachHang</strong> (@Model.BieuMauDat.SoDienThoai)</p>
+            @if (Model.KetQuaKiemTra != null)
+            {
+                <div class="small mb-2">
+                    Số ngăn sử dụng: <strong>@Model.KetQuaKiemTra.TongSoNganDaDung/@Model.KetQuaKiemTra.SoNganToiDa</strong> ·
+                    Tổng trọng lượng: <strong>@Model.KetQuaKiemTra.TongTrongLuongGram g</strong> ·
+                    Tổng tiền tạm tính: <strong>@DichVuTinhGia.DinhDangTienVnd(Model.KetQuaKiemTra.TongTienCombo)</strong>
+                </div>
+            }
+            @if (string.IsNullOrWhiteSpace(Model.BieuMauDat.LoiChucTet) == false)
+            {
+                <div class="small fst-italic">Lời chúc trên thiệp: "@Model.BieuMauDat.LoiChucTet"</div>
+            }
+        </div>
+    }
+
+    @if (string.IsNullOrWhiteSpace(Model.ThongBaoLoi) == false)
+    {
+        <div class="alert alert-danger rounded-4 border-0 shadow-sm mb-4">
+            <i class="bi bi-exclamation-circle-fill me-2"></i>@Model.ThongBaoLoi
+        </div>
+    }
+
+    <!-- Buoc 1: Chon vo hop -->
+    <section class="mb-4">
+        <h2 class="h5 fw-bold mb-3"><span class="badge rounded-pill me-2" style="background-color:#8B1E2D;">1</span>Chọn vỏ hộp quà</h2>
+        <div class="row g-3">
+            @foreach (VoHopQua vo in Model.DanhSachVoHop)
+            {
+                string lopDangChon = vo.MaVoHop == Model.MaVoHopMacDinh ? "dang-chon" : "";
+                <div class="col-md-4">
+                    <div class="the-vo-hop @lopDangChon"
+                         data-ma="@vo.MaVoHop"
+                         data-ten="@vo.TenVoHop"
+                         data-ngan="@vo.SoNganToiDa"
+                         data-gram="@vo.TrongLuongToiDaGram"
+                         data-gia="@vo.GiaVoHop">
+                        <img src="@vo.AnhUrl" alt="@vo.TenVoHop" class="w-100" style="aspect-ratio:16/9;object-fit:cover;" />
+                        <div class="p-3">
+                            <h3 class="fs-6 fw-bold mb-1">@vo.TenVoHop</h3>
+                            <p class="text-muted small mb-2">@vo.MoTa</p>
+                            <div class="d-flex justify-content-between align-items-center small">
+                                <span><i class="bi bi-grid me-1"></i>@vo.SoNganToiDa ngăn · Tối đa @vo.TrongLuongToiDaGram g</span>
+                                <strong style="color:#8B1E2D;">@DichVuTinhGia.DinhDangTienVnd(vo.GiaVoHop)</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </section>
+
+    <div class="row g-4">
+        <!-- Buoc 2: Chon san pham xep vao ngan -->
+        <div class="col-lg-7">
+            <h2 class="h5 fw-bold mb-3"><span class="badge rounded-pill me-2" style="background-color:#8B1E2D;">2</span>Chọn bánh kẹo xếp vào hộp</h2>
+            <div class="row g-3">
+                @foreach (SanPhamDto sp in Model.DanhSachSanPham)
+                {
+                    <div class="col-6 col-md-4">
+                        <div class="card h-100 border rounded-4 overflow-hidden">
+                            <img src="@sp.AnhDaiDienUrl" alt="@sp.TenSanPham" style="aspect-ratio:5/4;object-fit:cover;" />
+                            <div class="card-body p-2 d-flex flex-column">
+                                <div class="text-muted" style="font-size:0.7rem;">@sp.XuatXu · @sp.TrongLuongGram g</div>
+                                <div class="fw-semibold small lh-sm mb-2">@sp.TenSanPham</div>
+                                <div class="mt-auto">
+                                    <div class="fw-bold small mb-2" style="color:#8B1E2D;">@DichVuTinhGia.DinhDangTienVnd(sp.GiaBanCuoi)</div>
+                                    <button type="button"
+                                            class="btn btn-sm btn-tet-chinh w-100 py-1 nut-xep-vao-hop"
+                                            data-ma="@sp.MaSanPham"
+                                            data-ten="@sp.TenSanPham"
+                                            data-gia="@sp.GiaBanCuoi"
+                                            data-gram="@sp.TrongLuongGram"
+                                            data-anh="@sp.AnhDaiDienUrl">
+                                        <i class="bi bi-plus-lg me-1"></i>Xếp vào hộp
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Buoc 3: Xem ngan hop & gui form POST -->
+        <div class="col-lg-5">
+            <div class="bg-white border rounded-4 p-3 p-md-4 shadow-sm position-sticky" style="top:90px;">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h2 class="h5 fw-bold mb-0"><span class="badge rounded-pill me-2" style="background-color:#8B1E2D;">3</span>Hộp quà của bạn</h2>
+                    <button type="button" id="nutLamMoiHopQua" class="btn btn-sm btn-outline-secondary py-0 px-2">Làm trống</button>
+                </div>
+
+                <div class="small mb-1">Vỏ hộp: <strong id="nhanTenVoHopDangChon">-</strong></div>
+                <div class="small mb-1">Trạng thái ngăn: <strong id="nhanSoNganConLai">-</strong></div>
+                <div class="small mb-3">Trọng lượng: <strong id="nhanTrongLuongHop">-</strong></div>
+
+                <div id="canhBaoHopQua" class="alert alert-warning small py-2 px-3 d-none"></div>
+
+                <div class="khung-ngan-hop mb-3">
+                    <div id="luoiNganHopQua" class="row g-2"></div>
+                </div>
+
+                <div class="border-top pt-3 mb-3 small">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Tiền vỏ hộp:</span>
+                        <span id="nhanGiaVoHop">0₫</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Tiền bánh kẹo:</span>
+                        <span id="nhanTienSanPhamHop">0₫</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center fs-5 fw-bold">
+                        <span>Tổng tạm tính:</span>
+                        <span id="nhanTongTienHopQua" style="color:#8B1E2D;">0₫</span>
+                    </div>
+                </div>
+
+                <form method="post" action="/hop-qua/gui-yeu-cau">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="MaVoHop" id="oMaVoHopChon" value="@Model.MaVoHopMacDinh" />
+                    <input type="hidden" name="DanhSachChonChuoi" id="oDanhSachChonChuoi" value="" />
+
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold mb-1">Họ tên người đặt *</label>
+                        <input type="text" name="HoTenKhachHang" value="@Model.BieuMauDat.HoTenKhachHang" class="form-control form-control-sm" required />
+                    </div>
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold mb-1">Số điện thoại liên hệ *</label>
+                        <input type="text" name="SoDienThoai" value="@Model.BieuMauDat.SoDienThoai" class="form-control form-control-sm" required />
+                    </div>
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold mb-1">Địa chỉ giao hàng (dự kiến)</label>
+                        <input type="text" name="DiaChiGiaoHang" value="@Model.BieuMauDat.DiaChiGiaoHang" class="form-control form-control-sm" />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold mb-1">Lời chúc trên thiệp Tết 2027</label>
+                        <textarea name="LoiChucTet" rows="2" class="form-control form-control-sm" placeholder="Chúc mừng năm mới An Khang Thịnh Vượng...">@Model.BieuMauDat.LoiChucTet</textarea>
+                    </div>
+
+                    <button type="submit" id="nutGuiYeuCauHopQua" class="btn btn-tet-chinh w-100">
+                        <i class="bi bi-send-fill me-2"></i>Gửi yêu cầu đặt hộp quà
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script type="module" src="~/js/hop-qua.js" asp-append-version="true"></script>
+}

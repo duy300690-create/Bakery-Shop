@@ -1,50 +1,213 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+﻿@inject DichVuSanPham DichVuSanPhamLayout
+@{
+    List<LoaiSanPham> danhSachLoaiMenu = DichVuSanPhamLayout.LayTatCaLoai();
+    List<PhanKhuc> danhSachPhanKhucMenu = DichVuSanPhamLayout.LayTatCaPhanKhuc();
+}
+<!DOCTYPE html>
+<html lang="vi">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - BakeryShop.Web</title>
-    <script type="importmap"></script>
+    <title>@ViewData["Title"] - Hương Xuân 2027 | Bánh Kẹo Nhập Khẩu Cao Cấp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/BakeryShop.Web.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="~/css/tet2027.css" asp-append-version="true" />
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
-            <div class="container-fluid">
-                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">BakeryShop.Web</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                    <ul class="navbar-nav flex-grow-1">
+    <div class="thanh-thong-bao text-center">
+        <div class="container">
+            <i class="bi bi-sparkles me-1"></i>
+            Bộ sưu tập Bánh Kẹo Nhập Khẩu <strong>Tết Đinh Mùi 2027</strong> · Miễn phí gói thiệp chúc Tết &amp; ruy băng lụa ánh kim
+        </div>
+    </div>
+
+    <header class="header-tet">
+        <nav class="navbar navbar-expand-lg py-2">
+            <div class="container">
+                <a class="logo-thuong-hieu d-flex align-items-center gap-2" asp-controller="TrangChu" asp-action="Index">
+                    <span class="logo-bieu-tuong"><i class="bi bi-gift-fill"></i></span>
+                    <span>
+                        <span class="font-tieu-de d-block lh-1">Hương Xuân</span>
+                        <span class="d-block fw-semibold text-uppercase" style="font-size:0.65rem;letter-spacing:0.16em;color:#C8A252;">Tết Boutique 2027</span>
+                    </span>
+                </a>
+
+                <div class="d-flex align-items-center gap-2 d-lg-none">
+                    <button class="btn btn-sm btn-outline-dark position-relative rounded-pill px-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#gioHangTruot" aria-label="Mở giỏ hàng">
+                        <i class="bi bi-bag"></i>
+                        <span id="soLuongGioHangHeader" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+                    </button>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menuChinh" aria-controls="menuChinh" aria-expanded="false" aria-label="Mở menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+
+                <div class="collapse navbar-collapse" id="menuChinh">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                            <a class="nav-link nav-link-tet" asp-controller="TrangChu" asp-action="Index">Trang chủ</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link nav-link-tet dropdown-toggle" href="/danh-muc" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Danh mục bánh kẹo
+                            </a>
+                            <div class="dropdown-menu mega-menu-hop">
+                                <div class="row g-3">
+                                    <div class="col-md-7 border-end">
+                                        <div class="text-uppercase fw-bold small mb-2 px-2" style="color:#8B1E2D;letter-spacing:0.06em;">
+                                            <i class="bi bi-grid-fill me-1"></i>Phân loại nhập khẩu
+                                        </div>
+                                        @foreach (LoaiSanPham loai in danhSachLoaiMenu)
+                                        {
+                                            <a class="mega-menu-muc" href="/danh-muc?loai=@loai.DuongDan">
+                                                <div class="fw-semibold small">
+                                                    @loai.TenLoai
+                                                    @if (loai.LaLoaiMoi == true)
+                                                    {
+                                                        <span class="badge ms-1" style="background-color:#C8A252;color:#231F20;font-size:0.62rem;">Mới</span>
+                                                    }
+                                                </div>
+                                                <div class="text-muted" style="font-size:0.75rem;">@loai.MoTaNgan</div>
+                                            </a>
+                                        }
+                                    </div>
+                                    <div class="col-md-5">
+                                        <div class="text-uppercase fw-bold small mb-2 px-2" style="color:#8B1E2D;letter-spacing:0.06em;">
+                                            <i class="bi bi-gem me-1"></i>Theo phân khúc
+                                        </div>
+                                        @foreach (PhanKhuc pk in danhSachPhanKhucMenu)
+                                        {
+                                            <a class="mega-menu-muc" href="/danh-muc?phanKhuc=@pk.DuongDan">
+                                                <div class="fw-semibold small">@pk.TenPhanKhuc</div>
+                                                <div class="text-muted" style="font-size:0.74rem;">@pk.MoTa</div>
+                                            </a>
+                                        }
+                                        <hr class="my-2" />
+                                        <a class="mega-menu-muc fw-semibold small" href="/danh-muc?nhom=khuyen-mai" style="color:#8B1E2D;">
+                                            <i class="bi bi-tag-fill me-1"></i>Ưu đãi đặc biệt Tết 2027
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-tet" href="/danh-muc?nhom=hang-moi">Hàng mới về</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                            <a class="nav-link nav-link-tet" href="/danh-muc?nhom=ban-chay">Bán chạy</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-tet fw-semibold" style="color:#8B1E2D;" asp-controller="HopQua" asp-action="Index">
+                                <i class="bi bi-box2-heart-fill me-1"></i>Tự gói hộp quà
+                                <span id="soLuongHopQuaHeader" class="badge rounded-pill ms-1" style="background-color:#C8A252;color:#231F20;">0</span>
+                            </a>
                         </li>
                     </ul>
+
+                    <div class="d-none d-lg-flex align-items-center gap-2">
+                        <form action="/danh-muc" method="get" class="d-flex">
+                            <input type="text" name="tuKhoa" class="form-control form-control-sm rounded-pill px-3" placeholder="Tìm bánh, xuất xứ..." style="width:175px;border-color:#E4D9CB;" />
+                        </form>
+                        <button class="btn btn-tet-vien btn-sm position-relative" type="button" data-bs-toggle="offcanvas" data-bs-target="#gioHangTruot">
+                            <i class="bi bi-bag me-1"></i>Giỏ hàng
+                        </button>
+                    </div>
                 </div>
             </div>
         </nav>
     </header>
-    <div class="container">
-        <main role="main" class="pb-3">
-            @RenderBody()
-        </main>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <!-- Gio hang truot ngang (Offcanvas) -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="gioHangTruot" aria-labelledby="tieuDeGioHangTruot">
+        <div class="offcanvas-header border-bottom" style="background-color:#FAF6F0;">
+            <h5 class="offcanvas-title font-tieu-de" id="tieuDeGioHangTruot" style="color:#8B1E2D;">
+                <i class="bi bi-bag-heart me-2"></i>Giỏ hàng của bạn
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Đóng"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="noiDungGioHangOffcanvas" class="flex-grow-1 overflow-auto"></div>
+            <div class="border-top pt-3 mt-3">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="fw-semibold">Tạm tính:</span>
+                    <span id="tongTienGioHangOffcanvas" class="fs-5 fw-bold" style="color:#8B1E2D;">0₫</span>
+                </div>
+                <a asp-controller="GioHang" asp-action="Index" class="btn btn-tet-chinh w-100 mb-2">
+                    Xem giỏ hàng &amp; gửi yêu cầu
+                </a>
+                <a asp-controller="HopQua" asp-action="Index" class="btn btn-tet-vien w-100">
+                    Chuyển sang tự gói hộp quà
+                </a>
+            </div>
+        </div>
     </div>
 
-    <footer class="border-top footer text-muted">
+    <!-- Thong bao noi nhanh -->
+    <div id="thongBaoNhanh" class="thong-bao-nhanh" role="status" aria-live="polite">
+        <div class="d-flex align-items-center gap-2">
+            <i class="bi bi-check-circle-fill" style="color:#E2C37A;"></i>
+            <span id="noiDungThongBaoNhanh" class="small"></span>
+        </div>
+    </div>
+
+    <footer class="footer-tet mt-5 pt-5 pb-4">
         <div class="container">
-            &copy; 2026 - BakeryShop.Web - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h4 class="font-tieu-de mb-2" style="color:#E2C37A;">Hương Xuân · Tết 2027</h4>
+                    <p class="small mb-3" style="color:#C7BDB2;">
+                        Chuyên phân phối bánh quy bơ, socola nghệ nhân, kẹo mềm, hạt dinh dưỡng và trà thượng hạng nhập khẩu chính ngạch từ châu Âu, Nhật Bản, Đài Loan, Úc và Mỹ.
+                    </p>
+                    <div class="small" style="color:#C7BDB2;">
+                        <i class="bi bi-geo-alt me-1 text-warning"></i>Bản demo chạy Docker (.NET 10 LTS) &amp; sẵn sàng kết nối Supabase PostgreSQL
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-uppercase fw-bold small mb-3" style="color:#E2C37A;">Khám phá</h6>
+                    <ul class="list-unstyled small d-flex flex-column gap-2">
+                        <li><a href="/danh-muc?nhom=noi-bat">Tuyển tập nổi bật</a></li>
+                        <li><a href="/danh-muc?nhom=hang-moi">Hàng mới về</a></li>
+                        <li><a href="/danh-muc?nhom=loai-moi">Loại mới ra mắt</a></li>
+                        <li><a href="/danh-muc?nhom=ban-chay">Bán chạy nhất</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h6 class="text-uppercase fw-bold small mb-3" style="color:#E2C37A;">Dịch vụ quà Tết</h6>
+                    <ul class="list-unstyled small d-flex flex-column gap-2">
+                        <li><a href="/hop-qua">Tự dựng combo hộp quà</a></li>
+                        <li><a href="/danh-muc?phanKhuc=doanh-nghiep-vip">Quà doanh nghiệp VIP</a></li>
+                        <li><a href="/danh-muc?phanKhuc=cao-cap">Hộp quà cao cấp</a></li>
+                        <li><a href="/gio-hang">Giỏ hàng &amp; đặt thử</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="text-uppercase fw-bold small mb-3" style="color:#E2C37A;">Liên hệ đặt hàng</h6>
+                    <p class="small mb-1"><i class="bi bi-telephone me-2 text-warning"></i>0900 202 727</p>
+                    <p class="small mb-1"><i class="bi bi-envelope me-2 text-warning"></i>quatet@huongxuan2027.vn</p>
+                    <p class="small mb-0"><i class="bi bi-clock me-2 text-warning"></i>08:00 – 21:30 hằng ngày</p>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color:rgba(200,162,82,0.28);" />
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small" style="color:#AFA59A;">
+                <span>&copy; 2027 Hương Xuân Boutique. Dự án demo ASP.NET Core MVC (.NET 10 LTS).</span>
+                <span>Không REST API · Route .cshtml thuần · Đỏ rượu vang, Kem ngà &amp; Ánh kim</span>
+            </div>
         </div>
     </footer>
-    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script type="module" src="~/js/gio-hang.js" asp-append-version="true"></script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

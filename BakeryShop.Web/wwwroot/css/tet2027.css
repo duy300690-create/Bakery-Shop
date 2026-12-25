@@ -1,0 +1,385 @@
+:root {
+    --do-ruou-vang: #8B1E2D;
+    --do-dam: #5E111C;
+    --kem-nga: #FAF6F0;
+    --kem-am: #F2EAE0;
+    --anh-kim: #C8A252;
+    --anh-kim-sang: #E2C37A;
+    --chu-toi: #231F20;
+    --chu-phu: #635B58;
+    --vien-nhe: #E4D9CB;
+    --trang: #FFFFFF;
+}
+
+html, body {
+    background-color: var(--kem-nga);
+    color: var(--chu-toi);
+    font-family: "Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+}
+
+.font-tieu-de {
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+}
+
+/* Thanh thong bao tren cung */
+.thanh-thong-bao {
+    background-color: var(--do-dam);
+    color: var(--anh-kim-sang);
+    font-size: 0.82rem;
+    letter-spacing: 0.03em;
+    padding: 0.45rem 0;
+}
+
+/* Header & Mega Menu */
+.header-tet {
+    background-color: rgba(250, 246, 240, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--vien-nhe);
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.logo-thuong-hieu {
+    color: var(--do-ruou-vang);
+    font-weight: 700;
+    font-size: 1.28rem;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+}
+
+.logo-thuong-hieu:hover {
+    color: var(--do-dam);
+}
+
+.logo-bieu-tuong {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--do-ruou-vang), var(--do-dam));
+    color: var(--anh-kim-sang);
+    border: 1px solid var(--anh-kim);
+    font-size: 1rem;
+}
+
+.nav-link-tet {
+    color: var(--chu-toi);
+    font-weight: 500;
+    font-size: 0.94rem;
+    padding: 0.55rem 0.85rem;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.nav-link-tet:hover,
+.nav-link-tet:focus {
+    color: var(--do-ruou-vang);
+    background-color: rgba(139, 30, 45, 0.06);
+}
+
+.mega-menu-hop {
+    width: min(680px, 92vw);
+    border: 1px solid var(--vien-nhe);
+    border-radius: 16px;
+    background-color: var(--trang);
+    box-shadow: 0 18px 40px rgba(35, 31, 32, 0.12);
+    padding: 1.25rem;
+}
+
+.mega-menu-muc {
+    display: block;
+    text-decoration: none;
+    color: var(--chu-toi);
+    padding: 0.48rem 0.65rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.mega-menu-muc:hover {
+    background-color: var(--kem-nga);
+    color: var(--do-ruou-vang);
+}
+
+/* Nut bam chu dao */
+.btn-tet-chinh {
+    background-color: var(--do-ruou-vang);
+    color: var(--trang);
+    border: 1px solid var(--do-ruou-vang);
+    font-weight: 600;
+    border-radius: 999px;
+    padding: 0.58rem 1.35rem;
+    transition: all 0.22s ease;
+}
+
+.btn-tet-chinh:hover,
+.btn-tet-chinh:focus {
+    background-color: var(--do-dam);
+    border-color: var(--do-dam);
+    color: var(--trang);
+    transform: translateY(-1px);
+}
+
+.btn-tet-vang {
+    background-color: var(--anh-kim);
+    color: var(--chu-toi);
+    border: 1px solid var(--anh-kim);
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 0.62rem 1.45rem;
+    transition: all 0.22s ease;
+}
+
+.btn-tet-vang:hover {
+    background-color: var(--anh-kim-sang);
+    border-color: var(--anh-kim-sang);
+    color: var(--chu-toi);
+}
+
+.btn-tet-vien {
+    background-color: transparent;
+    color: var(--do-ruou-vang);
+    border: 1.5px solid var(--do-ruou-vang);
+    font-weight: 600;
+    border-radius: 999px;
+    padding: 0.5rem 1.15rem;
+    transition: all 0.2s ease;
+}
+
+.btn-tet-vien:hover {
+    background-color: var(--do-ruou-vang);
+    color: var(--trang);
+}
+
+/* Banner Swiper */
+.banner-tet-slide {
+    min-height: 430px;
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 3rem 2.75rem;
+    color: var(--kem-nga);
+    border: 1px solid rgba(200, 162, 82, 0.45);
+}
+
+.banner-nen-do {
+    background: radial-gradient(circle at 82% 28%, rgba(200, 162, 82, 0.28), transparent 48%),
+                linear-gradient(130deg, #8B1E2D 0%, #5B111C 60%, #36080E 100%);
+}
+
+.banner-nen-nau {
+    background: radial-gradient(circle at 80% 25%, rgba(226, 195, 122, 0.26), transparent 45%),
+                linear-gradient(130deg, #4F231B 0%, #2C120E 65%, #1A0907 100%);
+}
+
+.banner-nen-xanh {
+    background: radial-gradient(circle at 78% 30%, rgba(226, 195, 122, 0.25), transparent 48%),
+                linear-gradient(130deg, #274D37 0%, #163022 65%, #0D1E15 100%);
+}
+
+.nhan-chien-dich {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background-color: rgba(200, 162, 82, 0.2);
+    border: 1px solid rgba(226, 195, 122, 0.65);
+    color: var(--anh-kim-sang);
+    border-radius: 999px;
+    padding: 0.35rem 0.9rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* The san pham dong nhat chieu cao anh */
+.the-san-pham {
+    background-color: var(--trang);
+    border: 1px solid var(--vien-nhe);
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+.the-san-pham:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(139, 30, 45, 0.09);
+    border-color: rgba(200, 162, 82, 0.7);
+}
+
+.khung-anh-san-pham {
+    position: relative;
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    background-color: var(--kem-am);
+}
+
+.khung-anh-san-pham img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.the-san-pham:hover .khung-anh-san-pham img {
+    transform: scale(1.04);
+}
+
+.nhan-giam-gia {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: var(--do-ruou-vang);
+    color: var(--trang);
+    font-weight: 700;
+    font-size: 0.75rem;
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+}
+
+.nhan-xuat-xu {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: rgba(250, 246, 240, 0.94);
+    color: var(--chu-toi);
+    font-weight: 600;
+    font-size: 0.73rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    border: 1px solid var(--vien-nhe);
+}
+
+.gia-ban-chinh {
+    color: var(--do-ruou-vang);
+    font-weight: 800;
+    font-size: 1.08rem;
+}
+
+.gia-goc-gach {
+    color: #8C8380;
+    text-decoration: line-through;
+    font-size: 0.86rem;
+}
+
+/* Khoi ke san pham */
+.tieu-de-ke-vung {
+    border-left: 4px solid var(--anh-kim);
+    padding-left: 0.9rem;
+}
+
+/* Khoi CTA dong goi hop qua */
+.khoi-cta-hop-qua {
+    background: linear-gradient(125deg, #5E111C 0%, #8B1E2D 55%, #6A1622 100%);
+    color: var(--kem-nga);
+    border-radius: 24px;
+    border: 1px solid rgba(200, 162, 82, 0.5);
+    padding: 2.6rem 2.2rem;
+}
+
+/* The vo hop qua */
+.the-vo-hop {
+    border: 2px solid var(--vien-nhe);
+    border-radius: 16px;
+    background-color: var(--trang);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    overflow: hidden;
+    height: 100%;
+}
+
+.the-vo-hop.dang-chon {
+    border-color: var(--do-ruou-vang);
+    box-shadow: 0 0 0 3px rgba(139, 30, 45, 0.14);
+}
+
+.khung-ngan-hop {
+    background-color: var(--kem-nga);
+    border: 1.5px dashed var(--anh-kim);
+    border-radius: 14px;
+    padding: 1rem;
+    min-height: 110px;
+}
+
+.o-ngan-trong {
+    border: 1px dashed #CDBBA2;
+    border-radius: 10px;
+    padding: 0.6rem;
+    background-color: rgba(255, 255, 255, 0.65);
+    font-size: 0.8rem;
+    color: var(--chu-phu);
+    text-align: center;
+}
+
+.o-ngan-da-dien {
+    border: 1px solid rgba(139, 30, 45, 0.35);
+    border-radius: 10px;
+    padding: 0.55rem 0.65rem;
+    background-color: var(--trang);
+}
+
+/* Footer */
+.footer-tet {
+    background-color: #231F20;
+    color: #EAE2D7;
+    border-top: 3px solid var(--anh-kim);
+}
+
+.footer-tet a {
+    color: #DCD2C5;
+    text-decoration: none;
+}
+
+.footer-tet a:hover {
+    color: var(--anh-kim-sang);
+}
+
+/* Swiper tuy bien */
+.swiper-button-next,
+.swiper-button-prev {
+    color: var(--anh-kim-sang) !important;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: var(--anh-kim-sang) !important;
+}
+
+/* Thong bao noi (Toast) */
+.thong-bao-nhanh {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1090;
+    min-width: 260px;
+    background-color: var(--do-dam);
+    color: var(--kem-nga);
+    border: 1px solid var(--anh-kim);
+    border-radius: 14px;
+    padding: 0.85rem 1.15rem;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+    display: none;
+}
+
+.thong-bao-nhanh.hien-thi {
+    display: block;
+}
+
+@media (max-width: 767.98px) {
+    .banner-tet-slide {
+        min-height: 360px;
+        padding: 2rem 1.4rem;
+    }
+
+    .khoi-cta-hop-qua {
+        padding: 1.8rem 1.25rem;
+    }
+}

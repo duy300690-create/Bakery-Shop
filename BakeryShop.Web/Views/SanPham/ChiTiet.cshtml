@@ -1,0 +1,139 @@
+@model ChiTietSanPhamDto
+@{
+    ViewData["Title"] = Model.TenSanPham;
+}
+
+<div class="container py-4 py-md-5">
+    <nav aria-label="breadcrumb" class="mb-4 small">
+        <ol class="breadcrumb mb-0">
+            <li class="breadcrumb-item"><a href="/" class="text-decoration-none" style="color:#8B1E2D;">Trang chủ</a></li>
+            <li class="breadcrumb-item"><a href="/danh-muc?loai=@Model.DuongDanLoai" class="text-decoration-none" style="color:#8B1E2D;">@Model.TenLoai</a></li>
+            <li class="breadcrumb-item active" aria-current="page">@Model.TenSanPham</li>
+        </ol>
+    </nav>
+
+    <div class="row g-4 g-lg-5 align-items-start">
+        <div class="col-lg-6">
+            <div class="swiper sanPhamSwiper rounded-4 overflow-hidden border shadow-sm bg-white">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="@Model.AnhDaiDienUrl" alt="@Model.TenSanPham" class="w-100" style="aspect-ratio:5/4;object-fit:cover;" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="/anh/hop-qua/hop-6-ngan.svg" alt="Gợi ý đóng hộp quà Tết" class="w-100" style="aspect-ratio:5/4;object-fit:cover;" />
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="d-flex flex-wrap gap-2 mb-2">
+                <span class="badge rounded-pill" style="background-color:#8B1E2D;color:#FAF6F0;">
+                    <i class="bi bi-globe2 me-1"></i>Xuất xứ: @Model.XuatXu
+                </span>
+                <span class="badge rounded-pill" style="background-color:#E2C37A;color:#231F20;">
+                    @Model.TenPhanKhuc
+                </span>
+                @if (Model.DangKhuyenMai == true && Model.PhanTramGiam > 0)
+                {
+                    <span class="badge rounded-pill bg-danger">Giảm @Model.PhanTramGiam%</span>
+                }
+            </div>
+
+            <h1 class="font-tieu-de h2 mb-3">@Model.TenSanPham</h1>
+
+            <div class="d-flex align-items-baseline gap-3 mb-3">
+                <span class="fs-2 fw-bold" style="color:#8B1E2D;">@DichVuTinhGia.DinhDangTienVnd(Model.GiaBanCuoi)</span>
+                @if (Model.DangKhuyenMai == true)
+                {
+                    <span class="fs-5 text-muted text-decoration-line-through">@DichVuTinhGia.DinhDangTienVnd(Model.GiaGoc)</span>
+                }
+            </div>
+
+            <p class="text-secondary mb-4">@Model.MoTaChiTiet</p>
+
+            <div class="p-3 rounded-4 bg-white border mb-4">
+                <div class="row g-2 small">
+                    <div class="col-sm-6">
+                        <span class="text-muted">Trọng lượng tịnh:</span>
+                        <strong class="ms-1">@Model.TrongLuongGram g</strong>
+                    </div>
+                    <div class="col-sm-6">
+                        <span class="text-muted">Hạn sử dụng:</span>
+                        <strong class="ms-1">@Model.HanSuDung</strong>
+                    </div>
+                    <div class="col-12 mt-2">
+                        <span class="text-muted d-block">Thành phần chính:</span>
+                        <span>@Model.ThanhPhan</span>
+                    </div>
+                    <div class="col-12 mt-2">
+                        <div class="alert alert-warning py-2 px-3 mb-0 small border-0" style="background-color:#FFF5DE;">
+                            <i class="bi bi-exclamation-triangle-fill me-1 text-warning"></i>
+                            <strong>Cảnh báo dị ứng:</strong> @Model.CanhBaoDiUng
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+                <button type="button"
+                        class="btn btn-tet-chinh btn-lg nut-them-gio"
+                        data-ma="@Model.MaSanPham"
+                        data-ten="@Model.TenSanPham"
+                        data-gia="@Model.GiaBanCuoi"
+                        data-gram="@Model.TrongLuongGram"
+                        data-anh="@Model.AnhDaiDienUrl"
+                        data-duong-dan="@Model.DuongDan">
+                    <i class="bi bi-bag-plus me-2"></i>Thêm vào giỏ hàng
+                </button>
+                <button type="button"
+                        class="btn btn-tet-vang btn-lg nut-them-hop-qua"
+                        data-ma="@Model.MaSanPham"
+                        data-ten="@Model.TenSanPham"
+                        data-gia="@Model.GiaBanCuoi"
+                        data-gram="@Model.TrongLuongGram"
+                        data-anh="@Model.AnhDaiDienUrl">
+                    <i class="bi bi-box2-heart me-2"></i>Thêm vào hộp quà
+                </button>
+            </div>
+        </div>
+    </div>
+
+    @if (Model.SanPhamLienQuan.Count > 0)
+    {
+        <section class="mt-5 pt-4 border-top">
+            <h2 class="font-tieu-de h4 mb-4">Có thể bạn cũng thích</h2>
+            <div class="row g-3 g-md-4">
+                @foreach (SanPhamDto sp in Model.SanPhamLienQuan)
+                {
+                    <div class="col-6 col-lg-3">
+                        @await Component.InvokeAsync("TheSanPham", new { sanPham = sp })
+                    </div>
+                }
+            </div>
+        </section>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof Swiper !== "undefined") {
+                new Swiper(".sanPhamSwiper", {
+                    loop: true,
+                    pagination: {
+                        el: ".swiper-pagination",
+                        clickable: true
+                    },
+                    navigation: {
+                        nextEl: ".swiper-button-next",
+                        prevEl: ".swiper-button-prev"
+                    }
+                });
+            }
+        });
+    </script>
+}

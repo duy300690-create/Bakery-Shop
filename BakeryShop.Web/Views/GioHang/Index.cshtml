@@ -1,0 +1,87 @@
+@model YeuCauDatGioHangDto
+@{
+    ViewData["Title"] = "Giỏ hàng";
+    bool daGuiThanhCong = ViewBag.DaGuiThanhCong != null && (bool)ViewBag.DaGuiThanhCong == true;
+    string thongBaoLoi = ViewBag.ThongBaoLoi == null ? string.Empty : (string)ViewBag.ThongBaoLoi;
+    string maDonTam = ViewBag.MaDonTam == null ? string.Empty : (string)ViewBag.MaDonTam;
+    List<MucComboDto>? danhSachMucDaDat = ViewBag.DanhSachMucDaDat as List<MucComboDto>;
+    decimal tongTienDaDat = ViewBag.TongTienDaDat == null ? 0 : (decimal)ViewBag.TongTienDaDat;
+}
+
+<div class="container py-4 py-md-5">
+    <div class="tieu-de-ke-vung mb-4">
+        <span class="text-uppercase small fw-bold" style="color:#8B1E2D;">Xác nhận đơn demo</span>
+        <h1 class="font-tieu-de h2 mb-1">Giỏ hàng bánh kẹo Tết 2027</h1>
+        <p class="text-muted small mb-0">Kiểm tra lại sản phẩm và gửi yêu cầu đặt hàng bằng form POST trực tiếp.</p>
+    </div>
+
+    @if (daGuiThanhCong == true)
+    {
+        <input type="hidden" id="coXoaGioHangSauGui" value="true" />
+        <div class="alert border-0 shadow-sm rounded-4 p-4 mb-4" style="background-color:#EAF7EE;color:#1D5C31;">
+            <h2 class="h5 fw-bold mb-2"><i class="bi bi-check-circle-fill me-2"></i>Đã gửi yêu cầu đặt hàng thành công!</h2>
+            <p class="mb-2">Mã đơn tạm: <strong>@maDonTam</strong> · Khách hàng: <strong>@Model.HoTenKhachHang</strong> (@Model.SoDienThoai)</p>
+            @if (danhSachMucDaDat != null && danhSachMucDaDat.Count > 0)
+            {
+                <ul class="small mb-2">
+                    @foreach (MucComboDto muc in danhSachMucDaDat)
+                    {
+                        <li>@muc.TenSanPham x @muc.SoLuong — @DichVuTinhGia.DinhDangTienVnd(muc.ThanhTien)</li>
+                    }
+                </ul>
+            }
+            <div>Tổng tiền tạm tính: <strong>@DichVuTinhGia.DinhDangTienVnd(tongTienDaDat)</strong></div>
+        </div>
+    }
+
+    @if (string.IsNullOrWhiteSpace(thongBaoLoi) == false)
+    {
+        <div class="alert alert-danger rounded-4 border-0 shadow-sm mb-4">
+            <i class="bi bi-exclamation-circle-fill me-2"></i>@thongBaoLoi
+        </div>
+    }
+
+    <div class="row g-4">
+        <div class="col-lg-8">
+            <div class="bg-white border rounded-4 p-3 p-md-4 shadow-sm">
+                <div id="bangGioHangChinh"></div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="bg-white border rounded-4 p-3 p-md-4 shadow-sm">
+                <h2 class="h5 fw-bold mb-3">Thông tin nhận hàng</h2>
+                <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom">
+                    <span>Tổng tạm tính:</span>
+                    <strong id="tongTienTrangGioHang" class="fs-5" style="color:#8B1E2D;">0₫</strong>
+                </div>
+
+                <form method="post" action="/gio-hang/gui-don">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="DanhSachGioHangChuoi" id="oDanhSachGioHangChuoi" value="" />
+
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold mb-1">Họ tên người đặt *</label>
+                        <input type="text" name="HoTenKhachHang" value="@Model.HoTenKhachHang" class="form-control form-control-sm" required />
+                    </div>
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold mb-1">Số điện thoại *</label>
+                        <input type="text" name="SoDienThoai" value="@Model.SoDienThoai" class="form-control form-control-sm" required />
+                    </div>
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold mb-1">Địa chỉ giao hàng</label>
+                        <input type="text" name="DiaChiGiaoHang" value="@Model.DiaChiGiaoHang" class="form-control form-control-sm" />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold mb-1">Ghi chú thêm</label>
+                        <textarea name="GhiChu" rows="2" class="form-control form-control-sm">@Model.GhiChu</textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-tet-chinh w-100">
+                        <i class="bi bi-check2-circle me-2"></i>Gửi yêu cầu đặt hàng
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

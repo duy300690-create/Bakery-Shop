@@ -1,0 +1,250 @@
+@model TrangChuViewModel
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<section class="container pt-3 pt-md-4 pb-3">
+    <div class="swiper bannerTetSwiper rounded-4">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <div class="banner-tet-slide banner-nen-do">
+                    <div class="row align-items-center w-100 g-4">
+                        <div class="col-lg-7">
+                            <span class="nhan-chien-dich mb-3">
+                                <i class="bi bi-stars"></i>Bộ sưu tập Tết Đinh Mùi 2027
+                            </span>
+                            <h1 class="font-tieu-de display-5 fw-bold mb-3">
+                                Bánh Kẹo Nhập Khẩu<br />Gói Trọn Vị Xuân Sang
+                            </h1>
+                            <p class="lead fs-6 mb-4" style="color:#F2E9DD;max-width:540px;">
+                                Tuyển chọn bánh quy bơ Đan Mạch, socola nghệ nhân Bỉ, kẹo nougat Đài Loan và trà ô long thượng hạng — tự tay phối hộp quà mang dấu ấn riêng của bạn.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <a href="/hop-qua" class="btn btn-tet-vang">
+                                    <i class="bi bi-box2-heart-fill me-2"></i>Tự đóng gói hộp quà
+                                </a>
+                                <a href="/danh-muc" class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold">
+                                    Xem bộ sưu tập
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 text-center d-none d-lg-block">
+                            <img src="/anh/hop-qua/combo-hoang-gia.svg" alt="Combo Trà Bánh Hoàng Gia" class="img-fluid rounded-4 shadow-lg" style="max-height:310px;border:1px solid rgba(226,195,122,0.5);" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="banner-tet-slide banner-nen-nau">
+                    <div class="row align-items-center w-100 g-4">
+                        <div class="col-lg-7">
+                            <span class="nhan-chien-dich mb-3">
+                                <i class="bi bi-award"></i>Quà tặng doanh nghiệp VIP
+                            </span>
+                            <h2 class="font-tieu-de display-5 fw-bold mb-3">
+                                Socola Praline Bỉ &amp;<br />Truffle Thụy Sĩ Phiên Bản Tết
+                            </h2>
+                            <p class="lead fs-6 mb-4" style="color:#F2E9DD;max-width:540px;">
+                                Rương gỗ sơn mài 8 ngăn khóa đồng sang trọng, thích hợp tri ân đối tác và khách hàng thân thiết dịp đầu năm mới 2027.
+                            </p>
+                            <a href="/danh-muc?phanKhuc=doanh-nghiep-vip" class="btn btn-tet-vang">
+                                Khám phá dòng VIP
+                            </a>
+                        </div>
+                        <div class="col-lg-5 text-center d-none d-lg-block">
+                            <img src="/anh/hop-qua/combo-vip.svg" alt="Combo Thịnh Vượng VIP 2027" class="img-fluid rounded-4 shadow-lg" style="max-height:310px;border:1px solid rgba(226,195,122,0.5);" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="banner-tet-slide banner-nen-xanh">
+                    <div class="row align-items-center w-100 g-4">
+                        <div class="col-lg-7">
+                            <span class="nhan-chien-dich mb-3">
+                                <i class="bi bi-flower1"></i>Hương vị mới mùa Xuân
+                            </span>
+                            <h2 class="font-tieu-de display-5 fw-bold mb-3">
+                                Trà Ô Long Alishan &amp;<br />Matcha Uji Thưởng Xuân
+                            </h2>
+                            <p class="lead fs-6 mb-4" style="color:#F2E9DD;max-width:540px;">
+                                Cân bằng vị ngọt tinh tế của bánh quy bơ châu Âu với tách trà nóng thanh dịu hương hoa đầu năm.
+                            </p>
+                            <a href="/danh-muc?loai=tra-matcha" class="btn btn-tet-vang">
+                                Xem trà &amp; matcha
+                            </a>
+                        </div>
+                        <div class="col-lg-5 text-center d-none d-lg-block">
+                            <img src="/anh/san-pham/tra-o-long.svg" alt="Trà Ô Long Alishan" class="img-fluid rounded-4 shadow-lg" style="max-height:310px;border:1px solid rgba(226,195,122,0.5);" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+</section>
+
+<!-- Cam ket dich vu ngan gon -->
+<section class="container py-3">
+    <div class="row g-3 text-center text-md-start">
+        <div class="col-6 col-md-3">
+            <div class="p-3 rounded-4 bg-white border h-100 d-flex align-items-center gap-3">
+                <i class="bi bi-patch-check-fill fs-3" style="color:#8B1E2D;"></i>
+                <div>
+                    <div class="fw-bold small">Chính ngạch 100%</div>
+                    <div class="text-muted" style="font-size:0.75rem;">Đầy đủ xuất xứ &amp; HSD</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="p-3 rounded-4 bg-white border h-100 d-flex align-items-center gap-3">
+                <i class="bi bi-box2-heart-fill fs-3" style="color:#C8A252;"></i>
+                <div>
+                    <div class="fw-bold small">Đóng hộp theo ý thích</div>
+                    <div class="text-muted" style="font-size:0.75rem;">Tùy chọn 4, 6, 8 ngăn</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="p-3 rounded-4 bg-white border h-100 d-flex align-items-center gap-3">
+                <i class="bi bi-envelope-paper-heart-fill fs-3" style="color:#8B1E2D;"></i>
+                <div>
+                    <div class="fw-bold small">Thiệp chúc Tết riêng</div>
+                    <div class="text-muted" style="font-size:0.75rem;">Miễn phí in lời chúc</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="p-3 rounded-4 bg-white border h-100 d-flex align-items-center gap-3">
+                <i class="bi bi-truck fs-3" style="color:#C8A252;"></i>
+                <div>
+                    <div class="fw-bold small">Giao nhanh toàn quốc</div>
+                    <div class="text-muted" style="font-size:0.75rem;">Đóng gói chống sốc</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+    @await Component.InvokeAsync("KeSanPham", new { duLieuKe = new KeSanPhamViewModel
+    {
+        MaVungId = "ke-noi-bat",
+        NhanBadge = "Tâm điểm Tết 2027",
+        TieuDeKe = "Sản phẩm nổi bật",
+        PhuDeKe = "Những tuyệt phẩm bánh quy, socola và trà được yêu thích nhất mùa lễ hội.",
+        DuongDanXemThem = "/danh-muc?nhom=noi-bat",
+        DanhSachSanPham = Model.DanhSachNoiBat
+    }})
+
+    @await Component.InvokeAsync("KeSanPham", new { duLieuKe = new KeSanPhamViewModel
+    {
+        MaVungId = "ke-hang-moi",
+        NhanBadge = "Vừa cập bến",
+        TieuDeKe = "Hàng mới về",
+        PhuDeKe = "Lô bánh kẹo nhập khẩu mới nhất dành riêng cho bàn trà Xuân Đinh Mùi.",
+        DuongDanXemThem = "/danh-muc?nhom=hang-moi",
+        DanhSachSanPham = Model.DanhSachHangMoi
+    }})
+
+    <!-- Khoi CTA vao trinh dong goi combo -->
+    <section class="khoi-cta-hop-qua my-4">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+                <span class="nhan-chien-dich mb-2">
+                    <i class="bi bi-magic"></i>Trải nghiệm cá nhân hóa
+                </span>
+                <h2 class="font-tieu-de display-6 fw-bold mb-2">Tự tay phối hộp quà Tết mang dấu ấn riêng</h2>
+                <p class="mb-0" style="color:#F1E6D8;max-width:600px;">
+                    Chọn vỏ hộp 4 ngăn, 6 ngăn hoặc Rương sơn mài 8 ngăn. Xếp từng món bánh kẹo nhập khẩu bạn thích, hệ thống tự tính trọng lượng, số ngăn còn trống và tổng chi phí ngay lập tức.
+                </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+                <a href="/hop-qua" class="btn btn-tet-vang btn-lg">
+                    <i class="bi bi-box2-heart-fill me-2"></i>Mở trình dựng hộp quà
+                </a>
+            </div>
+        </div>
+    </section>
+
+    @await Component.InvokeAsync("KeSanPham", new { duLieuKe = new KeSanPhamViewModel
+    {
+        MaVungId = "ke-loai-moi",
+        NhanBadge = "Dòng mới 2027",
+        TieuDeKe = "Loại mới ra mắt",
+        PhuDeKe = "Kẹo mềm Nougat, caramel Pháp và trà thưởng xuân vừa được bổ sung năm nay.",
+        DuongDanXemThem = "/danh-muc?nhom=loai-moi",
+        DanhSachSanPham = Model.DanhSachLoaiMoi
+    }})
+
+    @await Component.InvokeAsync("KeSanPham", new { duLieuKe = new KeSanPhamViewModel
+    {
+        MaVungId = "ke-ban-chay",
+        NhanBadge = "Ưa chuộng nhất",
+        TieuDeKe = "Sản phẩm bán chạy",
+        PhuDeKe = "Gợi ý an toàn và tinh tế để biếu gia đình, bạn bè và đồng nghiệp.",
+        DuongDanXemThem = "/danh-muc?nhom=ban-chay",
+        DanhSachSanPham = Model.DanhSachBanChay
+    }})
+
+    <!-- Goi y combo mau dong san -->
+    <section class="py-4 py-md-5">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-4">
+            <div class="tieu-de-ke-vung">
+                <span class="badge rounded-pill mb-1" style="background-color:rgba(200,162,82,0.2);color:#5E111C;">Gợi ý nhanh</span>
+                <h2 class="font-tieu-de h3 mb-1">Gói quà Tết đóng sẵn</h2>
+                <p class="text-muted small mb-0">Các bộ combo phối sẵn cân đối cả hương vị lẫn thẩm mỹ.</p>
+            </div>
+            <a href="/hop-qua" class="btn btn-sm btn-tet-vien">Tự phối hộp khác</a>
+        </div>
+        <div class="row g-3 g-md-4">
+            @foreach (ComboMau combo in Model.DanhSachComboMau)
+            {
+                <div class="col-md-6 col-lg-3">
+                    <div class="the-san-pham">
+                        <div class="khung-anh-san-pham">
+                            <img src="@combo.AnhUrl" alt="@combo.TenCombo" loading="lazy" />
+                        </div>
+                        <div class="p-3 d-flex flex-column flex-grow-1">
+                            <h3 class="fs-6 fw-bold mb-1">@combo.TenCombo</h3>
+                            <p class="text-muted small mb-3">@combo.MoTa</p>
+                            <div class="mt-auto d-flex justify-content-between align-items-center">
+                                <span class="gia-ban-chinh">@DichVuTinhGia.DinhDangTienVnd(combo.GiaCombo)</span>
+                                <a href="/hop-qua?maVoHop=@combo.MaVoHop" class="btn btn-sm btn-tet-chinh">Chọn mẫu</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </section>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof Swiper !== "undefined") {
+                new Swiper(".bannerTetSwiper", {
+                    loop: true,
+                    autoplay: {
+                        delay: 4800,
+                        disableOnInteraction: false
+                    },
+                    pagination: {
+                        el: ".swiper-pagination",
+                        clickable: true
+                    },
+                    navigation: {
+                        nextEl: ".swiper-button-next",
+                        prevEl: ".swiper-button-prev"
+                    }
+                });
+            }
+        });
+    </script>
+}

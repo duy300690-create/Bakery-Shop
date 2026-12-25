@@ -1,0 +1,115 @@
+@model DanhMucViewModel
+@{
+    ViewData["Title"] = Model.TieuDeTrang;
+}
+
+<div class="container py-4 py-md-5">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-4">
+        <div class="tieu-de-ke-vung">
+            <span class="text-uppercase small fw-bold" style="color:#8B1E2D;">Bộ sưu tập Tết 2027</span>
+            <h1 class="font-tieu-de h2 mb-1">@Model.TieuDeTrang</h1>
+            <p class="text-muted small mb-0">Tìm thấy <strong>@Model.DanhSachSanPham.Count</strong> sản phẩm nhập khẩu phù hợp.</p>
+        </div>
+        <a href="/hop-qua" class="btn btn-tet-vang btn-sm">
+            <i class="bi bi-box2-heart-fill me-1"></i>Tự dựng hộp quà
+        </a>
+    </div>
+
+    <form method="get" action="/danh-muc" class="p-3 p-md-4 rounded-4 bg-white border mb-4 shadow-sm">
+        <div class="row g-3 align-items-end">
+            <div class="col-md-3">
+                <label class="form-label small fw-semibold">Từ khóa / xuất xứ</label>
+                <input type="text" name="tuKhoa" value="@Model.TuKhoa" class="form-control form-control-sm" placeholder="Ví dụ: Bỉ, Matcha, Macca..." />
+            </div>
+            <div class="col-md-3">
+                <label class="form-label small fw-semibold">Loại sản phẩm</label>
+                <select name="loai" class="form-select form-select-sm">
+                    <option value="">Tất cả loại</option>
+                    @foreach (LoaiSanPham loai in Model.DanhSachLoai)
+                    {
+                        if (Model.DuongDanLoaiDangChon == loai.DuongDan)
+                        {
+                            <option value="@loai.DuongDan" selected="selected">@loai.TenLoai</option>
+                        }
+                        else
+                        {
+                            <option value="@loai.DuongDan">@loai.TenLoai</option>
+                        }
+                    }
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small fw-semibold">Phân khúc</label>
+                <select name="phanKhuc" class="form-select form-select-sm">
+                    <option value="">Tất cả</option>
+                    @foreach (PhanKhuc pk in Model.DanhSachPhanKhuc)
+                    {
+                        if (Model.DuongDanPhanKhucDangChon == pk.DuongDan)
+                        {
+                            <option value="@pk.DuongDan" selected="selected">@pk.TenPhanKhuc</option>
+                        }
+                        else
+                        {
+                            <option value="@pk.DuongDan">@pk.TenPhanKhuc</option>
+                        }
+                    }
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small fw-semibold">Sắp xếp</label>
+                <select name="sapXep" class="form-select form-select-sm">
+                    @if (Model.SapXep == "mac-dinh")
+                    {
+                        <option value="mac-dinh" selected="selected">Mặc định</option>
+                    }
+                    else
+                    {
+                        <option value="mac-dinh">Mặc định</option>
+                    }
+                    @if (Model.SapXep == "gia-tang")
+                    {
+                        <option value="gia-tang" selected="selected">Giá tăng dần</option>
+                    }
+                    else
+                    {
+                        <option value="gia-tang">Giá tăng dần</option>
+                    }
+                    @if (Model.SapXep == "gia-giam")
+                    {
+                        <option value="gia-giam" selected="selected">Giá giảm dần</option>
+                    }
+                    else
+                    {
+                        <option value="gia-giam">Giá giảm dần</option>
+                    }
+                </select>
+            </div>
+            <div class="col-md-2 d-flex gap-2">
+                <input type="hidden" name="nhom" value="@Model.BoLocNhom" />
+                <button type="submit" class="btn btn-sm btn-tet-chinh flex-grow-1">Lọc</button>
+                <a href="/danh-muc" class="btn btn-sm btn-outline-secondary">Xóa</a>
+            </div>
+        </div>
+    </form>
+
+    @if (Model.DanhSachSanPham.Count == 0)
+    {
+        <div class="text-center py-5 bg-white rounded-4 border">
+            <i class="bi bi-search fs-1 text-muted d-block mb-2"></i>
+            <h2 class="h5">Không tìm thấy sản phẩm phù hợp</h2>
+            <p class="text-muted small">Hãy thử đổi từ khóa hoặc bỏ bớt bộ lọc nhé.</p>
+            <a href="/danh-muc" class="btn btn-tet-chinh mt-2">Xem tất cả sản phẩm</a>
+        </div>
+    }
+    else
+    {
+        <div class="row g-3 g-md-4">
+            @foreach (SanPhamDto sp in Model.DanhSachSanPham)
+            {
+                <div class="col-6 col-lg-3">
+                    @await Component.InvokeAsync("TheSanPham", new { sanPham = sp })
+                </div>
+            }
+        </div>
+    }
+</div>
