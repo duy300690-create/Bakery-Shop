@@ -21,5 +21,6 @@ public class SanPhamDto
     public bool LaHangMoi { get; set; }
     public bool LaBanChay { get; set; }
     public string AnhDaiDienUrl { get; set; } = string.Empty;
+    public string AnhBenTrongUrl { get; set; } = string.Empty;
     public int SoLuongTon { get; set; }
 }

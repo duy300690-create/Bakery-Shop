@@ -68,6 +68,10 @@ public class SanPham
     [Column("anh_dai_dien_url")]
     public string AnhDaiDienUrl { get; set; } = string.Empty;
 
+    [MaxLength(500)]
+    [Column("anh_ben_trong_url")]
+    public string AnhBenTrongUrl { get; set; } = string.Empty;
+
     [MaxLength(800)]
     [Column("mo_ta_chi_tiet")]
     public string MoTaChiTiet { get; set; } = string.Empty;

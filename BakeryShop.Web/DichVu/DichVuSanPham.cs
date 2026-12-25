@@ -138,6 +138,7 @@ public class DichVuSanPham
             LaHangMoi = sp.LaHangMoi,
             LaBanChay = sp.LaBanChay,
             AnhDaiDienUrl = sp.AnhDaiDienUrl,
+            AnhBenTrongUrl = string.IsNullOrWhiteSpace(sp.AnhBenTrongUrl) == true ? sp.AnhDaiDienUrl : sp.AnhBenTrongUrl,
             SoLuongTon = sp.SoLuongTon
         };
 
@@ -292,6 +293,7 @@ public class DichVuSanPham
             LaHangMoi = dtoCoBan.LaHangMoi,
             LaBanChay = dtoCoBan.LaBanChay,
             AnhDaiDienUrl = dtoCoBan.AnhDaiDienUrl,
+            AnhBenTrongUrl = dtoCoBan.AnhBenTrongUrl,
             SoLuongTon = dtoCoBan.SoLuongTon,
             ThanhPhan = timThay.ThanhPhan,
             CanhBaoDiUng = timThay.CanhBaoDiUng,

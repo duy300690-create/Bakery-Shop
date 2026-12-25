@@ -16,16 +16,42 @@
         <div class="col-lg-6">
             <div class="swiper sanPhamSwiper rounded-4 overflow-hidden border shadow-sm bg-white">
                 <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <img src="@Model.AnhDaiDienUrl" alt="@Model.TenSanPham" class="w-100" style="aspect-ratio:5/4;object-fit:cover;" />
+                    <div class="swiper-slide position-relative">
+                        <img src="@Model.AnhDaiDienUrl" alt="Hộp bên ngoài - @Model.TenSanPham" class="w-100" style="aspect-ratio:5/4;object-fit:cover;" />
+                        <span class="position-absolute bottom-0 start-0 m-3 badge rounded-pill px-3 py-2" style="background-color:rgba(94,17,28,0.88);color:#FAF6F0;">
+                            <i class="bi bi-gift-fill me-1"></i>Bên ngoài hộp
+                        </span>
                     </div>
-                    <div class="swiper-slide">
-                        <img src="/anh/hop-qua/hop-6-ngan.jpg" alt="Gợi ý đóng hộp quà Tết" class="w-100" style="aspect-ratio:5/4;object-fit:cover;" />
+                    <div class="swiper-slide position-relative">
+                        <img src="@Model.AnhBenTrongUrl" alt="Bánh kẹo bên trong - @Model.TenSanPham" class="w-100" style="aspect-ratio:5/4;object-fit:cover;" />
+                        <span class="position-absolute bottom-0 start-0 m-3 badge rounded-pill px-3 py-2" style="background-color:rgba(35,31,32,0.85);color:#E2C37A;">
+                            <i class="bi bi-box-seam me-1"></i>Chi tiết bên trong
+                        </span>
                     </div>
                 </div>
                 <div class="swiper-pagination"></div>
                 <div class="swiper-button-prev"></div>
                 <div class="swiper-button-next"></div>
+            </div>
+            <div class="row g-2 mt-2">
+                <div class="col-6">
+                    <div class="p-2 rounded-3 bg-white border d-flex align-items-center gap-2 small">
+                        <img src="@Model.AnhDaiDienUrl" alt="Bao bì hộp" style="width:52px;height:42px;object-fit:cover;border-radius:8px;" />
+                        <div>
+                            <div class="fw-semibold" style="color:#8B1E2D;">Hộp bên ngoài</div>
+                            <div class="text-muted" style="font-size:0.72rem;">Thiết kế sang trọng</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="p-2 rounded-3 bg-white border d-flex align-items-center gap-2 small">
+                        <img src="@Model.AnhBenTrongUrl" alt="Bên trong hộp" style="width:52px;height:42px;object-fit:cover;border-radius:8px;" />
+                        <div>
+                            <div class="fw-semibold" style="color:#231F20;">Bánh kẹo bên trong</div>
+                            <div class="text-muted" style="font-size:0.72rem;">Nguyên chất, thơm ngon</div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
 
